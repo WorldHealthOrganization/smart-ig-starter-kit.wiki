@@ -5,26 +5,25 @@ Status of SMART Guidelines as of January 2023
 
 Health Domain (L1)​ | Digital Adaptation Kits (L2)​ | Machine Readable (L3)​ | Executable Software (L4)​
 -- | -- | -- | --
-Data​ | Logic​ | Forms​ | Not on FHIR​ | FHIR-based ​
-Antenatal Care (ANC) + Adolescent Sexual Reproductive Health (ASRH) overlay​ | DONE​ | DONE | DONE​ | DONE | DONE | In progress*​
-Family Planning (FP) + ASRH overlay​ | DONE​ | DONE | ​ | ​ | MVP​ | ​
-Sexually Transmitted Infections (STI) + ASRH overlay​ | Will be published soon​ | DONE | ​ | ​ | ​ | ​
-HIV​ | DONE​ | In progress​ | ​ | ​
-Immunizations (EIR)​ | Will be published soon​ | Will be published soon​ | ​ | Being discussed​
-Child Health in Emergency Settings (Em Care)​ | Will be published soon​ | In progress​ | ​ | In progress​
-Digital Documentation of COVID-19 Certificates: Vaccination Status​ | DONE​ | DONE​ | DONE | DONE | ​ | DONE
-Digital Documentation of COVID-19 Certificates: Test Results​ | DONE | DONE​ | DONE​ | DONE | ​ | DONE
-Self Care – Sexual and Reproductive Health ​ | In progress​ | ​ | ​ | ​ | ​ | ​
-Tuberculosis (TB)​ | In progress​ | ​ | ​ | ​ | ​ | ​
-Birth Defects​ | In progress​ | ​ | ​ | ​ | DONE | ​
-Neglected Tropical Diseases (NTD)​ | Being discussed​ | ​ | ​ | ​ | ​ | ​
-Nutrition​ | Being discussed​ | ​ | ​ | ​ | ​ | ​
-Postnatal Care (PNC)​ | Being discussed​ | ​ | ​ | ​ | ​ | ​
-Health financing​ | Being discussed​ | ​ | ​ | ​ | ​ | ​
-Community Health Worker/ Primary Health Care​ | Being discussed​ | ​ | ​ | ​ | ​ | ​
-Emergency Care ​ | Being discussed​ | ​ | ​ | ​ | ​ | ​
-Cervical cancer​ | Being discussed​ | ​ | ​ | ​ | ​ | ​
-Intrapartum care​ | Being discussed​ | ​ | ​ | ​ | ​ | ​
+Antenatal Care (ANC) + Adolescent Sexual Reproductive Health (ASRH) overlay​ | [DONE](https://www.who.int/publications/i/item/9789240020306)​ | [DONE](https://github.com/WorldHealthOrganization/smart-anc) | In progress 
+Family Planning (FP) + ASRH overlay​ | [DONE​](https://www.who.int/publications/i/item/9789240029743) | [In progress](https://github.com/WorldHealthOrganization/smart-fp) 
+Sexually Transmitted Infections (STI) + ASRH overlay​ | In progress​ | [In progress](https://github.com/WorldHealthOrganization/smart-sti) | ​ 
+HIV​ | [DONE](https://www.who.int/publications/i/item/9789240054424)​ | In progress​ | ​ 
+Immunizations (EIR)​ | In progress​ | [In progress](https://github.com/WorldHealthOrganization/smart-immunizations)
+Child Health in Emergency Settings (Em Care)​ | Will be published soon​ | [Will be published soon](https://github.com/WorldHealthOrganization/smart-emcare) | Will be published soon
+Digital Documentation of COVID-19 Certificates: Vaccination Status​ | [DONE​](https://www.who.int/publications/i/item/WHO-2019-nCoV-Digital_certificates-vaccination-2021.1) | [DONE](https://worldhealthorganization.github.io/ddcc/)​ | DONE 
+Digital Documentation of COVID-19 Certificates: Test Results​ | [DONE](https://www.who.int/publications/i/item/WHO-2019-nCoV-Digital_certificates_diagnostic_test_results-2022.1) | [DONE](https://worldhealthorganization.github.io/ddcc/)​ | DONE​ 
+Self Care – Sexual and Reproductive Health ​ | In progress​ ​
+Tuberculosis (TB)​ | In progress​ ​
+Birth Defects​ | In progress​ 
+Community Health Worker/ Primary Health Care​ | In progress​ | ​ 
+Neglected Tropical Diseases (NTD)​ | Being discussed​ 
+Nutrition​ | Being discussed​ 
+Postnatal Care (PNC)​ | Being discussed​ 
+Health financing​ | Being discussed​  ​
+Emergency Care ​ | Being discussed​ | ​  ​
+Cervical cancer​ | Being discussed​ | ​
+Intrapartum care​ | Being discussed​ | ​  ​
 
 </div><!--EndFragment-->
 </body>
