@@ -6,17 +6,17 @@ Status of SMART Guidelines as of January 2023
 Health Domain (L1)​ | Digital Adaptation Kits (L2)​ | Machine Readable (L3)​ | Executable Software (L4)​
 -- | -- | -- | --
 Data​ | Logic​ | Forms​ | Not on FHIR​ | FHIR-based ​
-Antenatal Care (ANC) + Adolescent Sexual Reproductive Health (ASRH) overlay​ | P​ | ​ | ​ | ​ | ​ | In progress*​
-Family Planning (FP) + ASRH overlay​ | ​ | ​ | ​ | ​ | MVP​ | ​
-Sexually Transmitted Infections (STI) + ASRH overlay​ | Will be published soon​ | ​ | ​ | ​ | ​ | ​
-HIV​ | ​ | In progress​ | ​ | ​
+Antenatal Care (ANC) + Adolescent Sexual Reproductive Health (ASRH) overlay​ | DONE​ | DONE | DONE​ | DONE | DONE | In progress*​
+Family Planning (FP) + ASRH overlay​ | DONE​ | DONE | ​ | ​ | MVP​ | ​
+Sexually Transmitted Infections (STI) + ASRH overlay​ | Will be published soon​ | DONE | ​ | ​ | ​ | ​
+HIV​ | DONE​ | In progress​ | ​ | ​
 Immunizations (EIR)​ | Will be published soon​ | Will be published soon​ | ​ | Being discussed​
 Child Health in Emergency Settings (Em Care)​ | Will be published soon​ | In progress​ | ​ | In progress​
-Digital Documentation of COVID-19 Certificates: Vaccination Status​ | ​ | ​ | ​ | ​ | ​ | ​
-Digital Documentation of COVID-19 Certificates: Test Results​ | ​ | ​ | ​ | ​ | ​ | ​
+Digital Documentation of COVID-19 Certificates: Vaccination Status​ | DONE​ | DONE​ | DONE | DONE | ​ | DONE
+Digital Documentation of COVID-19 Certificates: Test Results​ | DONE | DONE​ | DONE​ | DONE | ​ | DONE
 Self Care – Sexual and Reproductive Health ​ | In progress​ | ​ | ​ | ​ | ​ | ​
 Tuberculosis (TB)​ | In progress​ | ​ | ​ | ​ | ​ | ​
-Birth Defects​ | In progress​ | ​ | ​ | ​ | ​ | ​
+Birth Defects​ | In progress​ | ​ | ​ | ​ | DONE | ​
 Neglected Tropical Diseases (NTD)​ | Being discussed​ | ​ | ​ | ​ | ​ | ​
 Nutrition​ | Being discussed​ | ​ | ​ | ​ | ​ | ​
 Postnatal Care (PNC)​ | Being discussed​ | ​ | ​ | ​ | ​ | ​
