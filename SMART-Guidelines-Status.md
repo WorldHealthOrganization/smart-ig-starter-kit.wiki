@@ -6,7 +6,7 @@ Status of SMART Guidelines as of January 2023
 Health Domain (L1)​ | Digital Adaptation Kits (L2)​ | Machine Readable (L3)​ | Executable Software (L4)​
 -- | -- | -- | --
 Data​ | Logic​ | Forms​ | Not on FHIR​ | FHIR-based ​
-Antenatal Care (ANC) + Adolescent Sexual Reproductive Health (ASRH) overlay​ | ​ | ​ | ​ | ​ | ​ | In progress*​
+Antenatal Care (ANC) + Adolescent Sexual Reproductive Health (ASRH) overlay​ | P​ | ​ | ​ | ​ | ​ | In progress*​
 Family Planning (FP) + ASRH overlay​ | ​ | ​ | ​ | ​ | MVP​ | ​
 Sexually Transmitted Infections (STI) + ASRH overlay​ | Will be published soon​ | ​ | ​ | ​ | ​ | ​
 HIV​ | ​ | In progress​ | ​ | ​
