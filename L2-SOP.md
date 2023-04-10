@@ -190,4 +190,26 @@ Guidance for 1.1 (List of related health interventions)
 Guidance for 1.2 (List of WHO recommendations)
 *	Insert all WHO guidelines and guidance documents used to inform the DAK. Provide a thumbnail and link to the original document. Add rows as necessary
 
+## 2. Personas
+
+Description | Purpose | Outputs
+-- | -- | --
+Depiction of the end-users, supervisors and related stakeholders who would be interacting with the digital system or involved in the care pathway.  	|Contextualization – To understand the wants, needs and constraints of the end-users|1.1 Description, competencies and essential interventions performed by **targeted personas** <br/>1.2 Description, competencies and essential interventions performed by **related personas**
+
+Guidance
+*	A “persona” is a generic depiction of a relevant stakeholder, or “end-user” of the system. 
+*	As the specific roles, demographic profiles, challenges and motivations, would vary greatly depending on the context and setting, “generic” versions of a “user persona” should be included in the DAK. Thus, “generic personas” for any health area should reflect WHO task shifting guidelines, national health workforce guidelines, and general commonalities found across multiple settings
+*	Ensure that names of the personas identified, and their abbreviations (if any) are consistently used throughout the document
+*	Key personas are personas who directly interact with the digital system and are represented in the business processes listed in the DAK
+*	Related personas are personas who are involved in the care context but do not directly interact with the systems
+	*	For example: The client/patient is often listed as a related person who is the subject of care but does not interact with the digital system directly
+*	Always include ISCO codes from the international classification of health workers
+*	Personas maybe identified/detailed in the following ways:
+	*	Through L1 guidelines which refer to specific personas
+	*	Through Requirement gathering workshops which help identify personas participating in certain workflows
+	*	Through in person interviews at facilities
+*	In the case when interviews at facilities on ground are conducted, take care to distill various interviews and generalize them into generic personas that could apply across countries. DAKs should not include country specific personas.
+	*	For example, if you’ve interviewed nurse midwives in two countries, a “generic persona” for a nurse midwife would be a combination of the commonalities between those two nurse-midwives
+*	Context-specific “user personas” can be added as an additional annex
+
 
