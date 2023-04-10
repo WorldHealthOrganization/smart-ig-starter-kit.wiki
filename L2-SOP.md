@@ -200,10 +200,10 @@ Guidance
 *	A “persona” is a generic depiction of a relevant stakeholder, or “end-user” of the system. 
 *	As the specific roles, demographic profiles, challenges and motivations, would vary greatly depending on the context and setting, “generic” versions of a “user persona” should be included in the DAK. Thus, “generic personas” for any health area should reflect WHO task shifting guidelines, national health workforce guidelines, and general commonalities found across multiple settings
 *	Ensure that names of the personas identified, and their abbreviations (if any) are consistently used throughout the document
-*	Key personas are personas who directly interact with the digital system and are represented in the business processes listed in the DAK
-*	Related personas are personas who are involved in the care context but do not directly interact with the systems
+*	**Key personas** are personas who directly interact with the digital system and are represented in the business processes listed in the DAK
+*	**Related personas** are personas who are involved in the care context but do not directly interact with the systems
 	*	For example: The client/patient is often listed as a related person who is the subject of care but does not interact with the digital system directly
-*	Always include ISCO codes from the international classification of health workers
+*	Always include ISCO codes from the [international classification of health workers](https://cdn.who.int/media/docs/default-source/health-workforce/dek/classifying-health-workers.pdf?sfvrsn=7b7a472d_3&download=true)
 *	Personas maybe identified/detailed in the following ways:
 	*	Through L1 guidelines which refer to specific personas
 	*	Through Requirement gathering workshops which help identify personas participating in certain workflows
