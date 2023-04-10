@@ -155,3 +155,39 @@ Please note that different forms exist for different publication types.** In thi
 Figure X depicts the step-by-step process to obtain clearance for the publication of a DAK (which falls under normative and standard-setting publications that are not guidelines publication)
 
 ![image](https://user-images.githubusercontent.com/38657562/230876254-12e7018d-26d1-4098-9420-1202ca6d07c7.png)
+
+# Overview of Templates
+The Digital Adaptation Kit (DAK) consists of 6 documents, with Excel spreadsheet web annexes that cover 5 of the 8 key components of a DAK: 
+
+| **File**                                                       | **Format**                                         |
+|----------------------------------------------------------------|----------------------------------------------------|
+|     The Digital Adaptation Kit template document               |     Written in Word document, published in PDF     |
+|     Web annex A: Core data dictionary                          |     Excel spreadsheet                              |
+|     Web annex B: Decision support logic                        |     Excel spreadsheet                              |
+|     Web annex C: Indicators and performance metrics            |     Excel spreadsheet                              |
+|     Web annex D. Functional and non-functional requirements    |     Excel spreadsheet                              |
+|     Web annex E. Scheduling logic                              |     Excel spreadsheet                              |
+
+**The “main” DAK document template**
+The Word document is the template for the “main” DAK document. The narrative text can and should be changed as needed for each specific health domain. However, highlighted throughout the document are places that health domain specificity should be added. 
+
+The components: Health interventions and recommendations, generic personas, user scenarios and other narrative components are directly edited and drafted within the DAK document template.
+
+The business process workflow diagrams would be generated in Cawemo, but should be included in the main DAK document as an image file.
+
+For the data dictionary, decision support logic, indicators and performance metrics, functional and non-functional requirements, and scheduling logic components, it is recommended that they are finalized in the Excel spreadsheet first before copying them over into this “main” DAK document.
+
+# Component-level guidelines
+## 1. Health interventions and recommendations
+
+Description | Purpose | Outputs
+-- | -- | --
+Overview of the health interventions and WHO recommendations included within this digital adaptation kit (DAK). DAKs are meant to be a repackaging and integration of WHO guidelines and guidance documents in a particular health domain. The list of health interventions is drawn from the universal health coverage (UHC) menu of interventions compiled by WHO (15). | Setting the stage – To   understand how this DAK would be applied to a digital tracking and   decision-support system in the context of specific health programmes and interventions | **1.1 List of related health interventions **based on WHO’s UHC essential interventions <br/> **1.2 List of related WHO recommendations** based on guidelines and guidance documents
+
+Guidance for 1.1 (List of related health interventions)
+* 	Insert a bulleted list of relevant interventions for the health domain in the DAK based on the UHC compendium of interventions
+
+Guidance for 1.2 (List of WHO recommendations)
+*	Insert all WHO guidelines and guidance documents used to inform the DAK. Provide a thumbnail and link to the original document. Add rows as necessary
+
+
