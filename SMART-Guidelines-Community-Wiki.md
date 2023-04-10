@@ -1,4 +1,4 @@
-This is SMART Guidelines Wiki page
+This is SMART Guidelines Community Wiki
 
 **Index**
 
