@@ -261,11 +261,74 @@ No. | Process   name | Process ID | Personas | Objectives | Task set
 ## 5. Data Dictionary
 
 
-## 5. Data Dictionary
+## 6. Decision support and logic
 
 
-## 5. Data Dictionary
+## 7. Scheduling logic
 
-## 5. Data Dictionary
+## 8. Indicators
 
+## 9. Functional and non-functional requirements
+
+# FAQs
+## General
+## Health interventions and recommendations
+## User scenarios
+## Personas
+## Business processes and workflows
+*	How much detail is too much detail?
+	*	The business process workflow should capture 80% of the scenario leaving out 20% for country adaptations
+	*	The level of detail should be tied to the necessity of detail in WHO recommendations
+	*	If the level of detail included in the workflow becomes applicable in one country context but not relevant in another – then probably simplification of the workflow and generalizing the workflow is needed
+
+
+## Data dictionary
+*	Which data elements are grayed out in the data dictionary?
+*	Is there any naming convention for data element labels?
+## Decision support and logic
+*	Can rows with the same input entry be merged?
+	*	Yes, rows with same input entry can be merged as per below criteria
+ 
+![image](https://user-images.githubusercontent.com/38657562/231397003-2b455e41-357f-45f7-a7a6-cff3cf77e935.png)
+
+*	Can rows with same output entry be merged? 
+	*	No, DMN Standard does not allow for rows with same output entries to be merged
+*	How to introduce decisions like “compelling reason” in the decision support table?
+	
+## Indicators
+## Functional and non-functional requirements
+*	Are interoperability requirements functional requirements or nonfunctional requirements?
+	
+
+#Library of commonly used components
+## Key Personas
+
+**Occupational   title** | **Description **| **Different names** | **ISCO code (21)**
+-- | -- | -- | --
+Auxiliary nurse midwife (ANM) | ANMs assist in the provision of maternal and newborn health care, particularly during childbirth but also in the prenatal and postpartum periods. ANMs have   some training in secondary school and a period of on-the-job training may be included, sometimes formalized in apprenticeships. Like an auxiliary nurse,   an auxiliary nurse midwife has basic nursing skills but no training in nursing decision-making. They possess some competencies in midwifery but are not fully qualified as midwives (22). | Auxiliary midwife (e.g. Bidan in Indonesia) | 3221   (Nursing associate professional)<br/>3222   (Midwifery associate professional) Midwife | A   person who has been assessed and registered by a state midwifery regulatory authority or similar regulatory authority. They offer care to childbearing women during pregnancy, labour and birth, and during the postpartum period.   They also care for the newborn and assist the mother with breastfeeding.   Their education lasts three, four or more years in nursing school, and it leads to a university or postgraduate university degree, or the equivalent. A   registered midwife has the full range of midwifery skills (22). | Registered   midwife, midwife, community midwife, nurse-midwife | 2222   (Midwifery professional)
+Nurse | A   graduate who has been legally authorized (registered) to practise after examination by a state board of nurse examiners or similar regulatory authority. Education includes three, four or more years in nursing school,   and it leads to a university or postgraduate university degree, or the equivalent. A registered nurse has the full range of nursing skills (20). | Registered   nurse, nurse practitioner, clinical nurse specialist, advance practice nurse,   practice nurse, licensed nurse, diploma nurse, BS nurse, nurse clinician | 2221   (Nursing professional)
+
+## Related Personas
+
+**Name **| **Description **| **Different names   (if relevant)** | **ISCO code     (if relevant) (21)**
+-- | -- | -- | --
+Client | A   man or woman who intends to receive family planning services from the targeted health worker personas. A client who is under 19 years of age is considered to be an adolescent. | Family   planning client | N/A
+Lay health worker | Any health worker who performs functions related to health-care delivery, was trained in some way in the context of the intervention but has received no   formal professional or paraprofessional certificate or tertiary education degree (22). | Community   health volunteer, village health worker, treatment supporter, promotors, etc. | 3259   (Health associate professionals not elsewhere classified)
+Community   health worker | Community health workers provide health education, referral and follow-up; case management and basic preventive health care; and home visiting services to specific communities. They provide support and assistance to clients seeking family planning and their families in navigating the health and social services system (20). | Health   extension worker | 3253   (Community health workers)
+Pharmacist | Often encountered at a retail outlet (e.g. a pharmacy, “chemist” or drug store), a   pharmacist stores, preserves, compounds and dispenses medicinal products,   including contraception. They counsel on the proper use and adverse effects of contraception following prescriptions issued by medical doctors and other healthcare professionals. Depending on the country policy, prescriptions for contraceptives might not be required and pharmacists are able to dispense contraceptives directly to the client. | Chemist,   clinical pharmacist, community pharmacist, hospital pharmacist, retail pharmacist,   dispensing chemist | 2262   (Pharmacists) Physician | A   legally qualified and licensed practitioner of medicine, concerned with maintaining or restoring human health through the study, diagnosis and treatment of disease and injury, through the science of medicine and the applied practice of that science. A medical doctor requires training in medical school. Depending on the jurisdiction and on the university providing the training, these may be either undergraduate-entry or graduate-entry courses. Gaining a basic medical degree may take from five to nine years,   depending on the jurisdiction and the university providing the training. | Family   doctor, general practitioner, medical doctor, specialist doctor (e.g.   gynaecologist, obstetrician), non-specialist doctor | 2211   (Generalist medical practitioners)<br/>2212   (Specialist medical practitioner)
+Laboratory   technician | A   person who performs clinical tests on specimens of bodily fluids and tissues in order to get information about the health of a patient or cause of death.   They use approved assays (phenotypic culture based, line-probe assays, etc.)    and operate equipment such as microscopes, PCR machines and flame photometers for analysis of biological material including sputum, stool,   blood, urine, pleural fluid, cerebrospinal fluid and respiratory samples.   This category includes occupations for which competent performance usually requires formal training in biomedical science, medical technology or a   related field. | Medical   laboratory technician, pathology laboratory technician, medical laboratory   assistant, pathology technician, laboratory personnel,   laboratory worker | 3212   (Medical and Pathology Laboratory Technicians)
+ISCO: International Standard Classification of   Occupations.
+
+## Business processes and workflows
+
+Registration
+Referral
+Reporting and Aggregation
+
+#Abbreviations
+SME subject matter expert
+DAK digital adaptation kit
+
+#References
+15. UHC compendium: repository of interventions for universal health coverage. Geneva: World Health Organization; 2020 (https://www.who.int/universal-health-coverage/compendium/interventions-by-programme-area, accessed 17 December 2020).
 
