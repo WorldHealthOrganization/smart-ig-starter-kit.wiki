@@ -196,7 +196,7 @@ Guidance for 1.2 (List of WHO recommendations)
 
 Description | Purpose | Outputs
 -- | -- | --
-Depiction of the end-users, supervisors and related stakeholders who would be interacting with the digital system or involved in the care pathway.  	|Contextualization – To understand the wants, needs and constraints of the end-users|1.1 Description, competencies and essential interventions performed by **targeted personas** <br/>1.2 Description, competencies and essential interventions performed by **related personas**
+Depiction of the end-users, supervisors and related stakeholders who would be interacting with the digital system or involved in the care pathway.  	|Contextualization – To understand the wants, needs and constraints of the end-users|2.1 Description, competencies and essential interventions performed by **targeted personas** <br/>2.2 Description, competencies and essential interventions performed by **related personas**
 
 Guidance
 *	A “persona” is a generic depiction of a relevant stakeholder, or “end-user” of the system. 
@@ -218,12 +218,11 @@ Guidance
 
 Description | Purpose | Outputs
 -- | -- | --
-Narratives that describe how the different personas may interact with each other.
-The user scenarios are only illustrative and are intended to give an idea of a typical workflow.|**Contextualization **– To understand how the system would be used, and how it would fit into existing workflows|Example **narrative **of how the targeted personas may interact with each other during a workflow
+Narratives that describe how the different personas may interact with each other. The user scenarios are only illustrative and are intended to give an idea of a typical workflow.|**Contextualization** – To understand how the system would be used, and how it would fit into existing workflows|**3.n Example narratives** of how the targeted personas may interact with each other during a workflow <br/>**3.n+1 Interpretations** of user scenarios on how they guide the development of data elements, decision support, and functional requirements 
 
 Guidance
 *	User Scenarios are a narrative description of how the end user would interact with the digital system.
-*	User scenarios use a story telling approach that help readers better understand how the system will be used and how it would fit into existing workflows.
+*	User scenarios use a storytelling approach that helps readers better understand how the system will be used and how it would fit into existing workflows.
 *	Illustrate 3 to 4 user scenarios in the DAK that describe typical interactions that one would expect to happen in the specific health programme area.
 *	In some cases, it could be helpful to include scenarios which are intricate in terms of guidelines, so that the reader better understands how the system will be used in those settings.
 *	It is not mandatory to include scenarios about common workflows like registration etc. in the DAK. If the L1 recommendations and guidelines for the health area being worked on in the DAK do not require anything unique from the registration, then it can be skipped.
@@ -233,3 +232,16 @@ Guidance
 	*	Details on what kind of data is collected and decisions are made 
 	*	Reflect the workflows that will be further elaborated on in Component 3: Business processes and workflows
 *	While writing the user scenarios, highlight in **yellow** key data elements that need to be recorded and/or calculated. Highlight in **blue** is some decision-support logic that can be automated in the system. Highlight in **green** some key functional and non-functional requirements that should be included in the system.
+
+## 4. Business processes and workflows
+
+Description | Purpose | Outputs
+-- | -- | --
+A business process is a set of related activities or tasks performed together to achieve the objectives of the health programme area, such as registration, counselling, referrals (1,16). Workflows are a visual representation of the progression of activities (tasks, decision points, interactions) that are performed within the business process (1,16). |**Contextualization and system design** – To understand how the digital system would fit into existing workflows and how best to design the system for that purpose|**4.1 Overview matrix** presenting the key processes in family planning <br/> **4.n Workflows** for identified business processes with annotations 
+
+Guidance
+*	The business process and workflow should follow the BPMN standard
+*	Use [cawemo](https://cawemo.com/) to create the business process diagrams
+	*	Save them in the DAK folder on SharePoint exported as a ‘.bpmn’ file and 
+	*	Include them in the DAK main document as an image
+*	Ideally before getting into specific workflows, you have defined the overview of all business processes in scope and put them in the overview of business processes table in the following format:
