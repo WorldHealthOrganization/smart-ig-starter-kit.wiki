@@ -300,7 +300,7 @@ No. | Process   name | Process ID | Personas | Objectives | Task set
 *	Are interoperability requirements functional requirements or nonfunctional requirements?
 	
 
-#Library of commonly used components
+# Library of commonly used components
 ## Key Personas
 
 **Occupational   title** | **Description **| **Different names** | **ISCO code (21)**
@@ -325,10 +325,10 @@ Registration
 Referral
 Reporting and Aggregation
 
-#Abbreviations
+# Abbreviations
 SME subject matter expert
 DAK digital adaptation kit
 
-#References
+# References
 15. UHC compendium: repository of interventions for universal health coverage. Geneva: World Health Organization; 2020 (https://www.who.int/universal-health-coverage/compendium/interventions-by-programme-area, accessed 17 December 2020).
 
