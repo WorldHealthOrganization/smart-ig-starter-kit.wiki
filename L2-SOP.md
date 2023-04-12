@@ -250,7 +250,8 @@ No. | Process   name | Process ID | Personas | Objectives | Task set
 -- | -- | -- | -- | -- | --
 [Alphabets series from A, B, C   so on and so forth..] | Title | ID used to reference this process throughout the DAK    [This will be important for referencing the other components like data   elements and decision logic. It is simply the “abbreviated health domain.#”   For example, “ANC.B” refers to the “Routine ANC Contact” process.] | Individuals interacting to complete the process    [Which groups of people or key functions and roles are involved in   completing the process?  E.g. Nurse, Head Nurse, Community Health   Worker, District Health Office, Client          Note: These are the groups that should be reflected in each swim lane   of your workflow diagram] | A concrete statement describing what the process seeks to achieve    [What is the purpose of this process? A short description of the   process can be detailed here as well.] | The general set of activities performed within the process    [What are the key tasks, aligned with the health worker cadres’ roles   and responsibilities that are involved in this business process? What   activity triggers the start of this process? When does this process end?]
 
-	*		Once all workflows are identified, start going through each workflow one by one to do the following:
+
+	*	Once all workflows are identified, start going through each workflow one by one to do the following:
 	*	Define the start and end point for each workflow
 	*	Define the workflow
 		*		For each workflow defined then derive the data elements needed, and the decision support needed
