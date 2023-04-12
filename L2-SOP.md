@@ -1,3 +1,5 @@
+_To submit feedback on this page please send an email to <a href= "mailto:SMART@who.int?subject = Providing Feedback">SMART@who.int</a>_
+
 # Overview of this SOP
 
 The standard operating procedure (SOP) is intended to guide Business Analysts, Vendors, Consultants engaged by WHO through the process of creating a Digital Adaptation Kit (DAK) for specific health programme areas. This document aims to set consistencies and alignment in the development process so that all DAKs are consistent in outputs.
