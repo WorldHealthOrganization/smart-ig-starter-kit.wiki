@@ -212,4 +212,22 @@ Guidance
 	*	For example, if you’ve interviewed nurse midwives in two countries, a “generic persona” for a nurse midwife would be a combination of the commonalities between those two nurse-midwives
 *	Context-specific “user personas” can be added as an additional annex
 
+## 3. User Scenarios
 
+Description | Purpose | Outputs
+-- | -- | --
+Narratives that describe how the different personas may interact with each other.
+The user scenarios are only illustrative and are intended to give an idea of a typical workflow.|**Contextualization **– To understand how the system would be used, and how it would fit into existing workflows|Example **narrative **of how the targeted personas may interact with each other during a workflow
+
+Guidance
+*	User Scenarios are a narrative description of how the end user would interact with the digital system.
+*	User scenarios use a story telling approach that help readers better understand how the system will be used and how it would fit into existing workflows.
+*	Illustrate 3 to 4 user scenarios in the DAK that describe typical interactions that one would expect to happen in the specific health programme area.
+*	In some cases, it could be helpful to include scenarios which are intricate in terms of guidelines, so that the reader better understands how the system will be used in those settings.
+*	It is not mandatory to include scenarios about common workflows like registration etc. in the DAK. If the L1 recommendations and guidelines for the health area being worked on in the DAK do not require anything unique from the registration, then it can be skipped.
+*	Every user scenario must include:
+	*	Personas involved based on the Generic Personas component 
+	*	Narrative description of who and how a digital system would be used  
+	*	Details on what kind of data is collected and decisions are made 
+	*	Reflect the workflows that will be further elaborated on in Component 3: Business processes and workflows
+*	While writing the user scenarios, highlight in **yellow** key data elements that need to be recorded and/or calculated. Highlight in **blue** is some decision-support logic that can be automated in the system. Highlight in **green** some key functional and non-functional requirements that should be included in the system.
