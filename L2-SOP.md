@@ -259,16 +259,56 @@ No. | Process   name | Process ID | Personas | Objectives | Task set
 	*	If the guidelines are not recently updated and the technical team has ideas that are forward looking for the system, go for future state of the systems along with sign off on the same with technical teams
 
 ## 5. Data Dictionary
+Description | Purpose | Outputs
+-- | -- | --
+Data elements required throughout the different points of the workflow.These data elements are mapped to the International Classification of Diseases version 11 (ICD-11) codes and other established concept mapping standards to ensure the data dictionary is compatible with other digital systems |**System design and interoperability** – To know which data elements need to be logged and how they map to other standard terminologies (e.g. ICD, Systematized Nomenclature of Medicine [SNOMED]) for interoperability with other standards-based systems |*5.1 List of core data elements* <br/>*5.2 List of calculated data elements* <br/> *5.3 Additional considerations* for adapting data dictionary <br/>Link to data dictionary with detailed data specifications in spreadsheet format (Web Annex A) 
+
+Guidance
+*	Only data that needs to be persisted for reporting, auditing, aggregation and exchange should be captured in the data dictionary. Any data element that is needed for secondary calculation that doesn't have an explicit need to persist, report, audit, aggregate or exchange should not be captured in the data dictionary (e.g. Data elements that are needed for the user interface (UI) of the reference application to be more user friendly should not be captured)
+*	For calculated fields, where data can be updated real time (such as Age) or where data is not dynamic (such as Age as of visit date), please denote that in the data element description (column D) and calculation fields (column I). Please see row 13 and row 14 in Health abbr.A. Registration tab for examples.
+*	The following information is required for each data element: activity ID, data element ID, data element label, description and definition, data type and coding
+*	The following information is optional based on the type of data element: input option, quantity sub-type, calculation, validation condition, required, conditionality, linkages to decision support table, linkages to aggregate indicators, annotations, 
+*	Notations for some of the required information include:
+	*	**Activity ID:** "Process ID""activity number"."activity name"
+	*	**Data Element ID:** "Process ID""activity number".“DE”“Running number”
+	*	**Explain Conditionality:** "Required if input in" "Data Element ID" "Data element label" "is true"
 
 
 ## 6. Decision support and logic
+Description | Purpose | Outputs
+-- | -- | --
+Decision-support logic and algorithms to support appropriate service delivery in accordance with WHO clinical, public health and data use guidelines. |**System design and adherence to recommended clinical practice** – To know what underlying logic needs to be coded into the system  |*6.1 List of decisions that need to be made throughout the encounter <br/> Link to decision-support tables in a spreadsheet format with inputs, outputs and triggers for each decision-support logic (Web Annex B) 
 
+Guidance
+*	The decision support and logic table should strictly follow the normative contents of the [DMN standard](https://www.omg.org/spec/DMN/1.4/Beta1/PDF)
+*	While starting the decision table, please make sure to choose a hit policy indicator. The hit policy specifies what the result of the decision is in cases of overlapping rules.
+*	Notations for some of the required information include:
+	*	**Decision ID:** “Process ID” “activity number”.”DT”
+	*	**Trigger:** “Process ID” “activity number” “activity name”
+	*	**Rule ID:** “Process ID” “activity number”.”DT”.”Rule number”
 
 ## 7. Scheduling logic
+Description | Purpose | Outputs
+-- | -- | --
+Scheduling logic and algorithms to support appropriate reminders and alerts in accordance with WHO clinical, public health and data use guidelines.|**System design and adherence to recommended clinical practice** – To know what underlying logic needs to be coded into the system  |*7.1 List of scheduling logic*<br/> Link to Scheduling logic for services in spreadsheet format (Web Annex E) 
 
 ## 8. Indicators
+Description | Purpose | Outputs
+-- | -- | --
+Core set of indicators that need to be aggregated for decision-making, performance metrics, and subnational and national reporting. These indicators and metrics are based on data that can feasibly be captured from a routine digital system, rather than survey-based tools. |**System design and adherence to recommended health monitoring practices** – To know what calculations and secondary data use are needed for the system, based on the principle of “collect once, use many” (9)  |**8.1 Indicators table** with numerator and denominator of data elements for calculation, along with appropriate disaggregation (Web Annex C) 
+
+Guidance
+*	The following information is required for each indicator: indicator ID, indicator name, definition, numeration definition, numerator computation, denominator definition and denominator computation
+*	The following information is optional for indicator (based on the indicator type): disaggregations and references
 
 ## 9. Functional and non-functional requirements
+Description | Purpose | Outputs
+-- | -- | --
+List of core functions and capabilities the system must have to meet the end-users’ needs and achieve tasks within the business process.|**System design** – To know what the system should be able to do |**9.1 Table of functional requirements** <br/> **9.2 Table of and non-functional requirements** with the intended end-user of each requirement, as well as why that user needs that functionality in the system (Web Annex D) 
+
+Guidance
+*	Functional and non-functional requirements should be restricted to what the requirements are coming from the L1 recommendations in terms of the health and data content and decision support logic
+*	Any other best practice requirements that are nice to have in terms of user-friendliness or cybersecurity can be shared as examples of requirements in a separate table which is not to be included in the compliance checks in the digital clearinghouse
 
 # FAQs
 ## General
