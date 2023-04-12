@@ -357,17 +357,16 @@ Lay health worker | Any health worker who performs functions related to health-c
 Community   health worker | Community health workers provide health education, referral and follow-up; case management and basic preventive health care; and home visiting services to specific communities. They provide support and assistance to clients seeking family planning and their families in navigating the health and social services system (20). | Health   extension worker | 3253   (Community health workers)
 Pharmacist | Often encountered at a retail outlet (e.g. a pharmacy, “chemist” or drug store), a   pharmacist stores, preserves, compounds and dispenses medicinal products,   including contraception. They counsel on the proper use and adverse effects of contraception following prescriptions issued by medical doctors and other healthcare professionals. Depending on the country policy, prescriptions for contraceptives might not be required and pharmacists are able to dispense contraceptives directly to the client. | Chemist,   clinical pharmacist, community pharmacist, hospital pharmacist, retail pharmacist,   dispensing chemist | 2262   (Pharmacists) Physician | A   legally qualified and licensed practitioner of medicine, concerned with maintaining or restoring human health through the study, diagnosis and treatment of disease and injury, through the science of medicine and the applied practice of that science. A medical doctor requires training in medical school. Depending on the jurisdiction and on the university providing the training, these may be either undergraduate-entry or graduate-entry courses. Gaining a basic medical degree may take from five to nine years,   depending on the jurisdiction and the university providing the training. | Family   doctor, general practitioner, medical doctor, specialist doctor (e.g.   gynaecologist, obstetrician), non-specialist doctor | 2211   (Generalist medical practitioners)<br/>2212   (Specialist medical practitioner)
 Laboratory   technician | A   person who performs clinical tests on specimens of bodily fluids and tissues in order to get information about the health of a patient or cause of death.   They use approved assays (phenotypic culture based, line-probe assays, etc.)    and operate equipment such as microscopes, PCR machines and flame photometers for analysis of biological material including sputum, stool,   blood, urine, pleural fluid, cerebrospinal fluid and respiratory samples.   This category includes occupations for which competent performance usually requires formal training in biomedical science, medical technology or a   related field. | Medical   laboratory technician, pathology laboratory technician, medical laboratory   assistant, pathology technician, laboratory personnel,   laboratory worker | 3212   (Medical and Pathology Laboratory Technicians)
-ISCO: International Standard Classification of   Occupations.
 
 ## Business processes and workflows
 
-Registration
-Referral
-Reporting and Aggregation
+Registration<br/>
+Referral<br/>
+Reporting and Aggregation<br/>
 
 # Abbreviations
-SME subject matter expert
-DAK digital adaptation kit
+SME subject matter expert<br/>
+DAK digital adaptation kit<br/>
 
 # References
 15. UHC compendium: repository of interventions for universal health coverage. Geneva: World Health Organization; 2020 (https://www.who.int/universal-health-coverage/compendium/interventions-by-programme-area, accessed 17 December 2020).
