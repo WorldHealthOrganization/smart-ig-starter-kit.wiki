@@ -1,7 +1,9 @@
-This is SMART Guidelines Community Wiki
+Welcome to the SMART Guidelines Wiki
 
 **Index**
 
-[SMART Guidelines Community Meetings](https://github.com/WorldHealthOrganization/smart-ig-starter-kit/wiki/SMART-Guidelines-Community-Meetings)
+[SMART Guidelines Community](https://github.com/WorldHealthOrganization/smart-ig-starter-kit/wiki/SMART-Guidelines-Community)
 
 [SMART Guidelines Status](https://github.com/WorldHealthOrganization/smart-ig-starter-kit/wiki/SMART-Guidelines-Status)
+
+[L2 SOP] (https://github.com/WorldHealthOrganization/smart-ig-starter-kit/wiki/L2-SOP)
