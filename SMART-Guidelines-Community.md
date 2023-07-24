@@ -6,7 +6,7 @@ Description: A GitHub Project to track all issues raised in the community across
 [Link to GitHub Project](https://github.com/orgs/WorldHealthOrganization/projects/32/views/1)
 
 # Join the Slack community FICS it!
-Please email smart@whoint or ask to be invited to the community in any of the weekly calls
+Please email smart@who.int or ask to be invited to the community in any of the weekly calls
 
 # AUTHORING Machine-readable SMART Guidelines Weekly Working Group Call
 Description: Community call to share learnings, questions and progress with regards to authoring of FHIR Implementation Guides for clinical content
