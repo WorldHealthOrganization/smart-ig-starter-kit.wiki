@@ -14,7 +14,7 @@ Child Health in Emergency Settings (Em Care)​ | Will be published soon​ | 
 Digital Documentation of COVID-19 Certificates: Vaccination Status​ | [DONE​](https://www.who.int/publications/i/item/WHO-2019-nCoV-Digital_certificates-vaccination-2021.1) | [DONE](https://worldhealthorganization.github.io/ddcc/)​ | DONE 
 Digital Documentation of COVID-19 Certificates: Test Results​ | [DONE](https://www.who.int/publications/i/item/WHO-2019-nCoV-Digital_certificates_diagnostic_test_results-2022.1) | [DONE](https://worldhealthorganization.github.io/ddcc/)​ | DONE​ 
 Self Care - Sexual and Reproductive Health | In progress​ ​
-Tuberculosis (TB)​ | In progress​ ​
+Tuberculosis (TB)​ | Will be published soon ​
 Birth Defects​ | In progress​ 
 Postnatal Care (PNC)​ | In progress
 Case Based Surveillance & Outbreak Toolkit​ | In progress​ | In progress
