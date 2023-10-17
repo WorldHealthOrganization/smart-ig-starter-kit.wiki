@@ -9,17 +9,22 @@ Antenatal Care (ANC) + Adolescent Sexual Reproductive Health (ASRH) overlay​ 
 Family Planning (FP) + ASRH overlay​ | [DONE​](https://www.who.int/publications/i/item/9789240029743) | [In progress](https://github.com/WorldHealthOrganization/smart-fp) 
 Sexually Transmitted Infections (STI) + ASRH overlay​ | In progress​ | [In progress](https://github.com/WorldHealthOrganization/smart-sti) | ​ 
 HIV​ | [DONE](https://www.who.int/publications/i/item/9789240054424)​ | In progress​ | ​ 
-Immunizations (EIR)​ | In progress​ | [In progress](https://github.com/WorldHealthOrganization/smart-immunizations)
-Child Health in Emergency Settings (Em Care)​ | Will be published soon​ | [Will be published soon](https://github.com/WorldHealthOrganization/smart-emcare) | Will be published soon
+Immunizations (EIR)​ | Will be published soon | [Will be published soon](https://build.fhir.org/ig/WorldHealthOrganization/smart-immunizations/branches/main/)
+Child Health in Emergency Settings (Em Care)​ | Will be published soon​ | [DONE](https://github.com/WorldHealthOrganization/smart-emcare) | [DONE](https://argusgit.argusoft.com/who-public/emcare)
 Digital Documentation of COVID-19 Certificates: Vaccination Status​ | [DONE​](https://www.who.int/publications/i/item/WHO-2019-nCoV-Digital_certificates-vaccination-2021.1) | [DONE](https://worldhealthorganization.github.io/ddcc/)​ | DONE 
 Digital Documentation of COVID-19 Certificates: Test Results​ | [DONE](https://www.who.int/publications/i/item/WHO-2019-nCoV-Digital_certificates_diagnostic_test_results-2022.1) | [DONE](https://worldhealthorganization.github.io/ddcc/)​ | DONE​ 
-Self Care – Sexual and Reproductive Health ​ | In progress​ ​
+Self Care - Sexual and Reproductive Health | In progress​ ​
 Tuberculosis (TB)​ | In progress​ ​
 Birth Defects​ | In progress​ 
-Community Health Worker/ Primary Health Care​ | In progress​ | ​ 
+Postnatal Care (PNC)​ | In progress
+Case Based Surveillance & Outbreak Toolkit​ | In progress​ | In progress
+Community Health Worker/ Primary Health Care​ | Being discussed 
+Integrated Management of Adolescent and Adult Illness/ Primary Health Care​ | Being discussed  
+Mortality Reporting | | Being discussed
 Neglected Tropical Diseases (NTD)​ | Being discussed​ 
+Noncommunicable Diseases (NCD)​ | Being discussed | Being discussed​ 
 Nutrition​ | Being discussed​ 
-Postnatal Care (PNC)​ | Being discussed​ 
+Personal Health Records | Being discussed​ | ​  
 Health financing​ | Being discussed​  ​
 Emergency Care ​ | Being discussed​ | ​  ​
 Cervical cancer​ | Being discussed​ | ​
