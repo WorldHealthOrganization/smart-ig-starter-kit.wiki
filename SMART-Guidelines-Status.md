@@ -17,7 +17,7 @@ Self Care - Sexual and Reproductive Health | In progress​ ​
 Tuberculosis (TB)​ | Will be published soon ​| Being discussed 
 Birth Defects​ | In progress​ 
 Postnatal Care (PNC)​ | In progress
-Case Based Surveillance & Outbreak Toolkit​ | In progress​ | In progress
+Case Based Surveillance & Outbreak Toolkit​ | Being discussed | In progress
 Community Health Worker/ Primary Health Care​ | Being discussed 
 Integrated Management of Adolescent and Adult Illness/ Primary Health Care​ | Being discussed  
 Mortality Reporting | | Being discussed
