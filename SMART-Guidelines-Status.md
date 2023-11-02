@@ -12,7 +12,7 @@ HIV​ | [DONE](https://www.who.int/publications/i/item/9789240054424)​ | In p
 Immunizations (EIR)​ | Will be published soon | Will be published soon​ | In progress​ | ​
 Child Health in Emergency Settings (Em Care)​ | Will be published soon​ | [DONE](https://github.com/WorldHealthOrganization/smart-emcare) | [DONE](https://argusgit.argusoft.com/who-public/emcare)
 Digital Documentation of COVID-19 Certificates: Vaccination Status​ | [DONE​](https://www.who.int/publications/i/item/WHO-2019-nCoV-Digital_certificates-vaccination-2021.1) | [DONE](https://worldhealthorganization.github.io/ddcc/)​ | DONE 
-Digital Documentation of COVID-19 Certificates: Test Results​ | [DONE](https://www.who.int/publications/i/item/WHO-2019-nCoV-Digital_certificates_diagnostic_test_results-2022.1) | [DONE](https://worldhealthorganization.github.io/ddcc/)​ | DONE​ 
+Digital Documentation of COVID-19 Certificates: Test Results​ | [DONE](https://www.who.int/publications/i/item/WHO-2019-nCoV-Digital_certificates_diagnostic_test_results-2022.1) | [DONE](https://worldhealthorganization.github.io/ddcc/)​ |
 Self Care - Sexual and Reproductive Health | In progress​ ​
 Tuberculosis (TB)​ | Will be published soon ​
 Birth Defects​ | In progress​ 
