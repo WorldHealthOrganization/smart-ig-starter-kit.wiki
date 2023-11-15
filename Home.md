@@ -7,3 +7,5 @@ Welcome to the SMART Guidelines Wiki
 [SMART Guidelines Status](https://github.com/WorldHealthOrganization/smart-ig-starter-kit/wiki/SMART-Guidelines-Status)
 
 [L2 SOP](https://github.com/WorldHealthOrganization/smart-ig-starter-kit/wiki/L2-SOP)
+
+[L3 SOP](https://worldhealthorganization.github.io/smart-ig-starter-kit)
