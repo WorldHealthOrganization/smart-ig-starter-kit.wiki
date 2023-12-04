@@ -2,7 +2,7 @@
 Description: A community of technologists and developers contributing to the development and adoption of SMART Guidelines and the users of SMART Guidelines including Ministries of Health and their counterparts and donors involved in the SMART Guidelines ecosystem.
 
 # Issues tracked at FHIRed-up!
-Description: A GitHub Project to track all issues raised in the community across 8 workstreams (see below) and more.
+Description: A GitHub Project to track all issues raised in the community across 4 workstreams (see below) and more.
 [Link to GitHub Project](https://github.com/orgs/WorldHealthOrganization/projects/32/views/1)
 
 # Join the Slack community FICS it!
