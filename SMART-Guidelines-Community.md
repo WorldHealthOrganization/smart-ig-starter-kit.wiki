@@ -15,9 +15,9 @@ When: Weekly on Mondays 3 PM - 4 PM CEST
 
 [Link to Meeting Notes](https://worldhealthorg-my.sharepoint.com/:w:/g/personal/ratanaprayuln_who_int/EVwk3JsUSVBBh2ew1xn7HtwBPd_TL2XL1ti48tymiVa36Q)
 
-Workstream # | Workstream Name | Workstream Lead 1 | Workstream Lead 1 Email | Workstream Lead 2 | Workstream Lead 2 Email | Mode of updates
--- | -- | -- | -- | -- | -- | --
-WS 6 | Strong L2 Foundation | Jose Costa Teixeira | jcostateixeira@path.org | Bryn Rhodes | bryn@smilecdr.com | Monday - authoring call
+L2toL3 | L2 to L3 | Bryn Rhodes | bryn@smilecdr.com | Jenny Thompson | jthompson@path.org | Monday - Authoring Call
+L3toL4| L3 to L4 | Bryn Rhodes | bryn@smilecdr.com | Jing Tang| jingtang@google.com | Monday - Authoring Call
+CB | Capacity Building | Fred Hersch | fredhersch@google.com | Isca Amanda/Anuraj Shankar | isca.amanda@sid-indonesia.org/anuraj.shankar@ndm.ox.ac.uk | Tuesday - Implementing Call
 
 # IMPLEMENTING Machine-readable SMART Guidelines Weekly Working Group Call
 Description: Community call to share learnings, questions and progress with regards to implementing SMART Guidelines content in applications
@@ -28,10 +28,7 @@ When: Weekly on Tuesdays 3 PM - 4 PM CEST
 
 Workstream # | Workstream Name | Workstream Lead 1 | Workstream Lead 1 Email | Workstream Lead 2 | Workstream Lead 2 Email | Mode of updates
 -- | -- | -- | -- | -- | -- | --
-WS 1 | FHIR Packages | Bryn Rhodes | bryn@smilecdr.com | Jing Tang | jingtang@google.com | Tuesday - Implementing Call
-WS 2 | CQL Performance | Vitor Pamplona | vitor.pamplona@pathcheck.org | Divya Ramnath | divyaramnath@google.com | Tuesday - Implementing Call
-WS 3 | General Performance | Omar Ismail | omarismail@google.com | Benjamin | bmulyungi@ona.io | Tuesday - Implementing Call
-WS 4 | L4 Commons | Matt Berg | mberg@ona.io | Kashyap Jois | kjois@iprdgroup.com | Tuesday - Implementing Call
-WS 5 | Simple Communication | Mridul | mridul@mpower-social.com | Rebecca Distler | rebecca.distler@mcgovern.org | Tuesday - Implementing Call
-WS 7 | Implementation & pre-requisites for Country Adoption | Anuraj Shankar | shankar.anuraj@gmail.com | Tessa Lennemann | tessa.lennemann@giz.de | Tuesday - Implementing Call
-WS 8 | Capacity Building | Fred Hersch | fredhersch@google.com | Steven Wanyee | swanyee@intellisoftkenya.com | Tuesday - Implementing Call
+L2toL3 | L2 to L3 | Bryn Rhodes | bryn@smilecdr.com | Jenny Thompson | jthompson@path.org | Monday - Authoring Call
+L3toL4| L3 to L4 | Bryn Rhodes | bryn@smilecdr.com | Jing Tang| jingtang@google.com | Tuesday - Authoring Call
+L4 | L4 | Kashyap Jois | kjois@iprdgroup.com | Kunjan Patel | kunjanp@argusoft.com | Tuesday - Implementing Call
+CB | Capacity Building | Fred Hersch | fredhersch@google.com | Isca Amanda/Anuraj Shankar | isca.amanda@sid-indonesia.org/anuraj.shankar@ndm.ox.ac.uk | Tuesday - Implementing Call
