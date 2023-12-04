@@ -15,6 +15,8 @@ When: Weekly on Mondays 3 PM - 4 PM CEST
 
 [Link to Meeting Notes](https://worldhealthorg-my.sharepoint.com/:w:/g/personal/ratanaprayuln_who_int/EVwk3JsUSVBBh2ew1xn7HtwBPd_TL2XL1ti48tymiVa36Q)
 
+Workstream # | Workstream Name | Workstream Lead 1 | Workstream Lead 1 Email | Workstream Lead 2 | Workstream Lead 2 Email | Mode of updates
+-- | -- | -- | -- | -- | -- | --
 L2toL3 | L2 to L3 | Bryn Rhodes | bryn@smilecdr.com | Jenny Thompson | jthompson@path.org | Monday - Authoring Call
 L3toL4| L3 to L4 | Bryn Rhodes | bryn@smilecdr.com | Jing Tang| jingtang@google.com | Monday - Authoring Call
 CB | Capacity Building | Fred Hersch | fredhersch@google.com | Isca Amanda/Anuraj Shankar | isca.amanda@sid-indonesia.org/anuraj.shankar@ndm.ox.ac.uk | Tuesday - Implementing Call
