@@ -30,7 +30,6 @@ When: Weekly on Tuesdays 3 PM - 4 PM CEST
 
 Workstream # | Workstream Name | Workstream Lead 1 | Workstream Lead 1 Email | Workstream Lead 2 | Workstream Lead 2 Email | Mode of updates
 -- | -- | -- | -- | -- | -- | --
-L2toL3 | L2 to L3 | Bryn Rhodes | bryn@smilecdr.com | Jenny Thompson | jthompson@path.org | Monday - Authoring Call
 L3toL4| L3 to L4 | Bryn Rhodes | bryn@smilecdr.com | Jing Tang| jingtang@google.com | Tuesday - Authoring Call
 L4 | L4 | Kashyap Jois | kjois@iprdgroup.com | Kunjan Patel | kunjanp@argusoft.com | Tuesday - Implementing Call
 CB | Capacity Building | Fred Hersch | fredhersch@google.com | Isca Amanda/Anuraj Shankar | isca.amanda@sid-indonesia.org/anuraj.shankar@ndm.ox.ac.uk | Tuesday - Implementing Call
