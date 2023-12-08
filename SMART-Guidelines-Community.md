@@ -19,7 +19,7 @@ Workstream # | Workstream Name | Workstream Lead 1 | Workstream Lead 1 Email | W
 -- | -- | -- | -- | -- | -- | --
 L2toL3 | L2 to L3 | Bryn Rhodes | bryn@smilecdr.com | Jenny Thompson | jthompson@path.org | Monday - Authoring Call
 L3toL4| L3 to L4 | Bryn Rhodes | bryn@smilecdr.com | Jing Tang| jingtang@google.com | Monday - Authoring Call
-CB | Capacity Building | Fred Hersch | fredhersch@google.com | Isca Amanda/Anuraj Shankar | isca.amanda@sid-indonesia.org/anuraj.shankar@ndm.ox.ac.uk | Tuesday - Authoring Call
+CB | Capacity Building | Fred Hersch | fredhersch@google.com | Isca Amanda/Anuraj Shankar | isca.amanda@sid-indonesia.org/anuraj.shankar@ndm.ox.ac.uk | Monday - Authoring Call
 
 # IMPLEMENTING Machine-readable SMART Guidelines Weekly Working Group Call
 Description: Community call to share learnings, questions and progress with regards to implementing SMART Guidelines content in applications
