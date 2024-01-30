@@ -16,7 +16,7 @@ Digital Documentation of COVID-19 Certificates: Test Results​ | [DONE](https:
 Self Care - Sexual and Reproductive Health | In progress​ ​
 Tuberculosis (TB)​ | Will be published soon ​| Being discussed 
 Birth Defects​ | In progress​ 
-Postnatal Care (PNC)​ | In progress
+Postnatal Care (PNC)​ | Will be published soon
 Case Based Surveillance & Outbreak Toolkit​ | Being discussed | In progress
 Community Health Worker/ Primary Health Care​ | Being discussed 
 Integrated Management of Adolescent and Adult Illness/ Primary Health Care​ | Being discussed  
