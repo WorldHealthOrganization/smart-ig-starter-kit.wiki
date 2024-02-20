@@ -9,3 +9,5 @@ Welcome to the SMART Guidelines Wiki
 [L2 SOP](https://github.com/WorldHealthOrganization/smart-ig-starter-kit/wiki/L2-SOP)
 
 [L3 SOP](https://worldhealthorganization.github.io/smart-ig-starter-kit)
+
+[SMART Guidelines Feedback Form](https://forms.office.com/e/QLXJP3LFKn)
