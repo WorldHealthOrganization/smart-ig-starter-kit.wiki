@@ -1,4 +1,4 @@
-_To submit feedback on this page please send an email to <a href= "mailto:SMART@who.int?subject = Providing Feedback">SMART@who.int</a>_
+To submit feedback on this page please fill out the [SMART Guidelines Feedback Form](https://forms.office.com/pages/responsepage.aspx?id=t8AQ9iS9OUuBCz3CgK-1kDK14mIQysZHtKsdAUxncUdUNlFRVkFCQUVGNDlZUEdWM1pNTFdXODlRNS4u)
 
 # Overview of this SOP
 
