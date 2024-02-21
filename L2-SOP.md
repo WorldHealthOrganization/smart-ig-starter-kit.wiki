@@ -19,7 +19,7 @@ Information detailed in the DAKs reflect generic workflow processes, data and de
 A DAK transforms narrative WHO recommendations for health domains  in the digital form such that it 
 * 	provides a common language across various audiences
 * 	ensure a common understanding of the appropriate health information content within a defined health programme area, as a mechanism to catalyse the effective use of these digital systems
-* 	ensure adherence to WHO clinical, public health and data use guidelines, and facilitate consistency of the health content that is used to inform the development of a person-centred digital tracking and decision-support (DTDS) system; 
+* 	ensure adherence to WHO clinical, public health and data use guidelines, and facilitate consistency of the health content that is used to inform the development of a person-centred point of service system (PCPOSS); 
 *	enable both health programme leads and digital health teams (including software developers) to have a joint understanding of the health content within the digital system, with a transparent mechanism to review the validity and accuracy of the health content; and 
 *	provide a starting point of the core data elements and decision-support logic that should be included within DTDS systems for specific health domains
 
@@ -83,9 +83,9 @@ Key activities in this phase:
 *	Prepare for the next phase
 	*	Review existing L1 clinical recommendations and guidelines
 	*	Create a document repository to store all DAK-related files
-	*	Create a document on the SharePoint site for [DAKs](https://worldhealthorg.sharepoint.com/sites/DigitalAcceleratorKits/Shared Documents/Forms/AllItems.aspx), the folder should be named as per the following notation: “health programme area name” + “DAK”
-		*	Under the health programme area DAK repository, create a Draft DAK folder to store all draft DAK files
-		*	**Clone** the DAK [template](https://worldhealthorg.sharepoint.com/sites/DigitalAcceleratorKits/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FDigitalAcceleratorKits%2FShared%20Documents%2FGeneral%2FTemplates%20and%20documentation%2FTemplates&viewid=bf998162%2Df31e%2D471e%2Dae71%2Ddf74fefbaa2d) and all Web Annex templates from the template folder into your Draft DAK folder
+	*	Create a folder on the SharePoint site for [DAKs](https://worldhealthorg.sharepoint.com/sites/DigitalAcceleratorKits/Shared%20Documents/Forms/AllItems.aspx), the folder should be named as per the following notation: “health programme area name” + “DAK”
+		*	Under the health programme area DAK repository, create a "Draft DAK" folder to store all draft DAK files
+		*	**Clone** the DAK templates from the [templates folder](https://worldhealthorg.sharepoint.com/:f:/r/sites/DigitalAcceleratorKits/Shared%20Documents/General/Templates%20and%20documentation/Templates/DAK%20Templates%20-%20For%20use%20by%20technical%20teams?csf=1&web=1&e=fdw69Y) into your Draft DAK folder
 **		*	Do not edit the templates in the source folder, only copy the template into your draft DAK folder**
 *	Create a list of questions, doubts, and items to discuss with the SMEs
 *	Create visual aids to go through workshops
@@ -111,11 +111,11 @@ Conduct consultations and workshops with technical teams to gather the requireme
 Dedicate a phase to assimilate notes gathered, analyze, and conceptualize the DAK and its components. Create a sketch of all the DAK components and review if all the dots connect or if there are gaps. Optionally, creating a [concept map](https://miro.com/concept-map/) can help put ideas together. 
 
 Some items to review at this stage:
-*	Do the personas identified connect with the personas identified in other components of the DAK, i.e., in the business processes, in functional requirements?
-*	Is the same persona referred to with different naming conventions at different places. Example: Health Worker, Health Care Worker at different places?
+*	Do the personas identified connect with the personas identified in other components of the DAK, for example, in the business processes, in functional requirements?
+*	Is the same persona referred to with different naming conventions at different places (e.g. "Health Worker" and "Health Care Worker" used in different components)?
 *	Do the business processes contain any specific activities that are too specific and may not hold true across various countries?
-*	Are there any decision support tables that rely on 10+ inputs, can they be bifurcated into separate decision support tables?
-*	Are the components defined as software neutral and do not assume any specific software/device?
+*	Are there any decision support tables that rely on 10+ inputs? Is it possible to split the decision-support table into separate decision-support tables?
+*	Are the components defined as software neutral and do not assume any specific software or device?
 
 Review the gaps and identify if there are any key changes to make. If some concepts could be approached in multiple ways – define the alternatives and review the pros and cons.
 
@@ -137,8 +137,8 @@ Checklist of items to review:
 ## Optimize
 Review the DAK to check if there is room for refactoring and optimizing some components, or if there is an easier way to represent certain concepts.
 *	Review the decision support table to see if the rules could be refactored or condensed
-*	Review the data dictionary if all Booleans are necessary, could some be designed as “select all that apply” multi-choice data elements?
-*	Review the business process workflows, if some steps are repeating could they be converted to sub-flows and referenced from the main flows? 
+*	Review the data dictionary, for example, check if all the data elements of type "Boolean" are necessary. Could we group "Booleans" as "List" data elements?
+*	Review the business processes, for example, check if some activities are repeating. Could we groups those activities and create a sub-process or a new business process referenced from the main flow? 
 
 ## Review with SMEs and DHI/PDH
 As with many documents, the digital accelerator kits will need to go through a series of reviews and be curated in an iterative manner to ensure buy in of all key stakeholders and accuracy in the development of each individual DAK component.
@@ -148,7 +148,7 @@ Once the DAK is drafted, consult the SMEs for a review of clinical content for e
 Incorporate feedback received from the technical teams and go through the drafting, testing, optimize and review steps again.
 
 ## Publish DAK
-In order to publish the DAK, it will need to go through the clearance process. The [WHO Press Intranet site](https://intranet.who.int/homes/whp/publishingwho/index.shtml) outlines the different steps involved in publishing and links to the policies that apply during those steps. The clearance procedures for publications are described in [Information Note 8/2020](https://intranet.who.int/asp/datacol/answer_upload.asp?survey_id=5797&view_id=8605&question_id=102005&answer_id=240071&respondent_id=543049). This page provides links to the different planning clearance forms and the memoranda and supporting documentation that should be used at each stage of the publishing process.  
+In order to be published, the DAK will need to go through the clearance process. The [WHO Press Intranet site](https://intranet.who.int/homes/whp/publishingwho/index.shtml) outlines the different steps involved in publishing and links to the policies that apply during those steps. The clearance procedures for publications are described in [Information Note 8/2020](https://intranet.who.int/asp/datacol/answer_upload.asp?survey_id=5797&view_id=8605&question_id=102005&answer_id=240071&respondent_id=543049). This page provides links to the different planning clearance forms and the memoranda and supporting documentation that should be used at each stage of the publishing process.  
 
 For clearance purposes, there are four different publication types: WHO guidelines, Normative and standard-setting publications that are not guidelines, Other WHO publications and External publications.  Normative and standard-setting products that are not guidelines include global strategies, implementation tools and guidance, data collection guidance or methods, standards and thresholds, and derivative products (derived from a guideline or other normative and standard-setting product). **Digital adaptation kits fall under the “Normative and standard-setting publications that are not guidelines.”**
 
@@ -165,26 +165,23 @@ The Digital Adaptation Kit (DAK) consists of 6 documents, with Excel spreadsheet
 |----------------------------------------------------------------|----------------------------------------------------|
 |     The Digital Adaptation Kit template document               |     Written in Word document, published in PDF     |
 |     Web annex A: Core data dictionary                          |     Excel spreadsheet                              |
-|     Web annex B: Decision support logic                        |     Excel spreadsheet                              |
+|     Web annex B: Decision-support logic                        |     Excel spreadsheet                              |
 |     Web annex C: Indicators and performance metrics            |     Excel spreadsheet                              |
-|     Web annex D. Functional and non-functional requirements    |     Excel spreadsheet                              |
-|     Web annex E. Scheduling logic                              |     Excel spreadsheet                              |
+|     Web annex D. Functional and non-functional requirements    |     Excel spreadsheet                              |            
 
-**The “main” DAK document template**
-The Word document is the template for the “main” DAK document. The narrative text can and should be changed as needed for each specific health domain. However, highlighted throughout the document are places that health domain specificity should be added. 
+The **Word document** is the template for the “main” DAK document. The narrative text can and should be changed as needed for each specific health domain. However, highlighted throughout the document are places that health domain specificity should be added. 
+The components: Health interventions and recommendations, generic personas, user scenarios and other narrative components are directly edited and drafted within this document.
 
-The components: Health interventions and recommendations, generic personas, user scenarios and other narrative components are directly edited and drafted within the DAK document template.
+The business processes diagrams can be generated in Microsoft Visio, [Camunda Modeler](https://camunda.com/platform/modeler/), [draw.io](https://app.diagrams.net/) or any other tool that is appropriate for creating BPMN (business process model and notation) diagrams. The diagrams should be included in the main DAK document as an image file. Additionally, a link to the repository where the BPMN files of the business processes are stored (such as a GitHub repository) can be also included in the document. In this way anyone wanting to reuse/modify/adapt the business processes based on local needs and context can easily do that.
 
-The business process workflow diagrams would be generated in Cawemo, but should be included in the main DAK document as an image file.
-
-For the data dictionary, decision support logic, indicators and performance metrics, functional and non-functional requirements, and scheduling logic components, it is recommended that they are finalized in the Excel spreadsheet first before copying them over into this “main” DAK document.
+For the data dictionary, decision support logic, indicators and performance metrics, functional and non-functional requirements it is recommended that they are finalized in the Excel spreadsheet first before copying them over into this “main” DAK document.
 
 # Component-level guidelines
 ## 1. Health interventions and recommendations
 
 Description | Purpose | Outputs
 -- | -- | --
-Overview of the health interventions and WHO recommendations included within this digital adaptation kit (DAK). DAKs are meant to be a repackaging and integration of WHO guidelines and guidance documents in a particular health domain. The list of health interventions is drawn from the universal health coverage (UHC) menu of interventions compiled by WHO (15). | Setting the stage – To   understand how this DAK would be applied to a digital tracking and   decision-support system in the context of specific health programmes and interventions | **1.1 List of related health interventions **based on WHO’s UHC essential interventions <br/> **1.2 List of related WHO recommendations** based on guidelines and guidance documents
+Overview of the health interventions and WHO recommendations included within this digital adaptation kit (DAK). DAKs are meant to be a repackaging and integration of WHO guidelines and guidance documents in a particular health domain. The list of health interventions is drawn from the universal health coverage (UHC) menu of interventions compiled by WHO (15). | Setting the stage – To   understand how this DAK would be applied to a digital tracking and   decision-support system in the context of specific health programmes and interventions | **1.1 List of related health interventions** based on WHO’s UHC essential interventions <br/> **1.2 List of related WHO recommendations** based on guidelines and guidance documents
 
 Guidance for 1.1 (List of related health interventions)
 * 	Insert a bulleted list of relevant interventions for the health domain in the DAK based on the UHC compendium of interventions
@@ -202,9 +199,9 @@ Guidance
 *	A “persona” is a generic depiction of a relevant stakeholder, or “end-user” of the system. 
 *	As the specific roles, demographic profiles, challenges and motivations, would vary greatly depending on the context and setting, “generic” versions of a “user persona” should be included in the DAK. Thus, “generic personas” for any health area should reflect WHO task shifting guidelines, national health workforce guidelines, and general commonalities found across multiple settings
 *	Ensure that names of the personas identified, and their abbreviations (if any) are consistently used throughout the document
-*	**Key personas** are personas who directly interact with the digital system and are represented in the business processes listed in the DAK
-*	**Related personas** are personas who are involved in the care context but do not directly interact with the systems
-	*	For example: The client/patient is often listed as a related person who is the subject of care but does not interact with the digital system directly
+*	**Key personas** are the main actors operating in care settings that are able to provide the required essential interventions for the specific health domain care delivery. 
+*	**Related personas** are other cadres and personas within the context of the specific health domain services. However, these personas are not identified as the central personas for the data and decision-support content detailed in the DAK.
+	*	For example: The data entry clerk is often listed as a related persona who is participating in health care services delivery but is not a main actor capable to provide required interventions.
 *	Always include ISCO codes from the [international classification of health workers](https://cdn.who.int/media/docs/default-source/health-workforce/dek/classifying-health-workers.pdf?sfvrsn=7b7a472d_3&download=true)
 *	Personas maybe identified/detailed in the following ways:
 	*	Through L1 guidelines which refer to specific personas
