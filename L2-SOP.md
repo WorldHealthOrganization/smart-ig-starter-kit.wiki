@@ -94,6 +94,7 @@ Key activities in this phase:
 
 ## Prefill DAK templates
 Review the L1 clinical recommendations and prefill DAK components to the extent possible before meeting the SMEs for requirement-gathering consultations. This step ensures more efficient use of time with SMEs during the consultations and helps draft a detailed, specific questionnaire to review in the sessions.
+Please review the templates available in SharePoint at [this location](https://worldhealthorg.sharepoint.com/:f:/r/sites/DigitalAcceleratorKits/Shared%20Documents/General/Templates%20and%20documentation/Templates/DAK%20Templates%20-%20For%20use%20by%20technical%20teams?csf=1&web=1&e=fdw69Y) and follow the instructions that explain how to fill in the documents.
 
 ## Gather Requirements
 Conduct consultations and workshops with technical teams to gather the requirements in detail. Follow the step-by-step approach outlined below to streamline the process.
@@ -158,77 +159,6 @@ Figure X depicts the step-by-step process to obtain clearance for the publicatio
 
 ![image](https://user-images.githubusercontent.com/38657562/230876254-12e7018d-26d1-4098-9420-1202ca6d07c7.png)
 
-# Overview of Templates
-The Digital Adaptation Kit (DAK) consists of 6 documents, with Excel spreadsheet web annexes that cover 5 of the 8 key components of a DAK: 
-
-| **File**                                                       | **Format**                                         |
-|----------------------------------------------------------------|----------------------------------------------------|
-|     The Digital Adaptation Kit template document               |     Written in Word document, published in PDF     |
-|     Web annex A: Core data dictionary                          |     Excel spreadsheet                              |
-|     Web annex B: Decision-support logic                        |     Excel spreadsheet                              |
-|     Web annex C: Indicators and performance metrics            |     Excel spreadsheet                              |
-|     Web annex D. Functional and non-functional requirements    |     Excel spreadsheet                              |            
-
-The **Word document** is the template for the “main” DAK document. The narrative text can and should be changed as needed for each specific health domain. However, highlighted throughout the document are places that health domain specificity should be added. 
-The components: Health interventions and recommendations, generic personas, user scenarios and other narrative components are directly edited and drafted within this document.
-
-The business processes diagrams can be generated in Microsoft Visio, [Camunda Modeler](https://camunda.com/platform/modeler/), [draw.io](https://app.diagrams.net/) or any other tool that is appropriate for creating BPMN (business process model and notation) diagrams. The diagrams should be included in the main DAK document as an image file. Additionally, a link to the repository where the BPMN files of the business processes are stored (such as a GitHub repository) can be also included in the document. In this way anyone wanting to reuse/modify/adapt the business processes based on local needs and context can easily do that.
-
-For the data dictionary, decision support logic, indicators and performance metrics, functional and non-functional requirements it is recommended that they are finalized in the Excel spreadsheet first before copying them over into this “main” DAK document.
-
-# Component-level guidelines
-## 1. Health interventions and recommendations
-
-Description | Purpose | Outputs
--- | -- | --
-Overview of the health interventions and WHO recommendations included within this digital adaptation kit (DAK). DAKs are meant to be a repackaging and integration of WHO guidelines and guidance documents in a particular health domain. The list of health interventions is drawn from the universal health coverage ([UHC](https://www.who.int/universal-health-coverage/compendium/interventions-by-programme-area)) menu of interventions compiled by WHO (15). | Setting the stage – To   understand how this DAK would be applied to a digital tracking and   decision-support system in the context of specific health programmes and interventions | **1.1 List of related health interventions** based on WHO’s UHC essential interventions <br/> **1.2 List of related WHO recommendations** based on guidelines and guidance documents
-
-Guidance for 1.1 (List of related health interventions)
-* 	Insert a bulleted list of relevant interventions for the health domain in the DAK based on the UHC compendium of interventions
-
-Guidance for 1.2 (List of WHO recommendations)
-*	Insert all WHO guidelines and guidance documents used to inform the DAK. Provide a thumbnail and link to the original document. Add rows as necessary
-
-## 2. Personas
-
-Description | Purpose | Outputs
--- | -- | --
-Depiction of the end-users, supervisors and related stakeholders who would be interacting with the digital system or involved in the care pathway.  	|Contextualization – To understand the wants, needs and constraints of the end-users|2.1 Description, competencies and essential interventions performed by **targeted personas** <br/>2.2 Description, competencies and essential interventions performed by **related personas**
-
-Guidance
-*	A “persona” is a generic depiction of a relevant stakeholder, or “end-user” of the system. 
-*	As the specific roles, demographic profiles, challenges and motivations, would vary greatly depending on the context and setting, “generic” versions of a “user persona” should be included in the DAK. Thus, “generic personas” for any health area should reflect WHO task shifting guidelines, national health workforce guidelines, and general commonalities found across multiple settings
-*	Ensure that names of the personas identified, and their abbreviations (if any) are consistently used throughout the document
-*	**Key personas** are the main actors operating in care settings that are able to provide the required essential interventions for the specific health domain care delivery. 
-*	**Related personas** are other cadres and personas within the context of the specific health domain services. However, these personas are not identified as the central personas for the data and decision-support content detailed in the DAK.
-	*	For example: The data entry clerk is often listed as a related persona who is participating in health care services delivery but is not a main actor capable to provide required interventions.
-*	Always include ISCO codes from the [international classification of health workers](https://cdn.who.int/media/docs/default-source/health-workforce/dek/classifying-health-workers.pdf?sfvrsn=7b7a472d_3&download=true)
-*	Personas maybe identified/detailed in the following ways:
-	*	Through L1 guidelines which refer to specific personas
-	*	Through Requirement gathering workshops which help identify personas participating in certain workflows
-	*	Through in person interviews at facilities
-*	In the case when interviews at facilities on ground are conducted, take care to distill various interviews and generalize them into generic personas that could apply across countries. DAKs should not include country specific personas.
-	*	For example, if you’ve interviewed nurse midwives in two countries, a “generic persona” for a nurse midwife would be a combination of the commonalities between those two nurse-midwives
-*	Context-specific “user personas” can be added as an additional annex
-
-## 3. User Scenarios
-
-Description | Purpose | Outputs
--- | -- | --
-Narratives that describe how the different personas may interact with each other. The user scenarios are only illustrative and are intended to give an idea of a typical workflow.|**Contextualization** – To understand how the system would be used, and how it would fit into existing workflows|**Example narratives** of how the targeted personas may interact with each other during a workflow <br/>**Interpretations** of user scenarios on how they guide the development of data elements, decision support, and functional requirements 
-
-Guidance
-*	User Scenarios are a narrative description of how the end user would interact with the digital system.
-*	User scenarios use a storytelling approach that helps readers better understand how the system will be used and how it would fit into existing workflows.
-*	Illustrate 3 to 4 user scenarios in the DAK that describe typical interactions that one would expect to happen in the specific health programme area.
-*	In some cases, it could be helpful to include scenarios which are intricate in terms of guidelines, so that the reader better understands how the system will be used in those settings.
-*	It is not mandatory to include scenarios about common workflows like registration etc. in the DAK. If the L1 recommendations and guidelines for the health area being worked on in the DAK do not require anything unique from the registration, then it can be skipped.
-*	Every user scenario must include:
-	*	Personas involved based on the Generic Personas component 
-	*	Narrative description of who and how a digital system would be used  
-	*	Details on what kind of data is collected and decisions are made 
-	*	Reflect the workflows that will be further elaborated on in Component 3: Business processes and workflows
-*	While writing the user scenarios, highlight in **yellow** key data elements that need to be recorded and/or calculated. Highlight in **blue** is some decision-support logic that can be automated in the system. Highlight in **green** some key functional and non-functional requirements that should be included in the system.
 
 ## 4. Business processes and workflows
 
@@ -310,7 +240,17 @@ Guidance
 ## General
 ## Health interventions and recommendations
 ## User scenarios
+*	How many scenarios should I have in the DAK? 
+	*	Illustrate 3 to 4 user scenarios in the DAK that describe typical interactions that one would expect to happen in the specific health programme area.
+	*	In some cases, it could be helpful to include scenarios which are intricate in terms of guidelines, so that the reader better understands how the system will be used in those settings.
+*	Shall I include in the scenarios content about common workflows, for example "registration" or "referral"? 
+	*	It is not mandatory to include scenarios about common workflows in the DAK. If the L1 recommendations and guidelines for the health area being worked on in the DAK do not refer to such workflows, then it can be skipped.
 ## Personas
+*	How to identify personas?  
+Personas maybe identified/detailed in the following ways:
+	*	Through L1 guidelines which refer to specific personas
+	*	Through Requirement gathering workshops which help identify personas participating in certain workflows
+	*	Through in person interviews at facilities
 ## Business processes and workflows
 *	How much detail is too much detail?
 	*	The business process workflow should capture 80% of the scenario leaving out 20% for country adaptations
