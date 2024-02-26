@@ -181,7 +181,7 @@ For the data dictionary, decision support logic, indicators and performance metr
 
 Description | Purpose | Outputs
 -- | -- | --
-Overview of the health interventions and WHO recommendations included within this digital adaptation kit (DAK). DAKs are meant to be a repackaging and integration of WHO guidelines and guidance documents in a particular health domain. The list of health interventions is drawn from the universal health coverage (UHC) menu of interventions compiled by WHO (15). | Setting the stage – To   understand how this DAK would be applied to a digital tracking and   decision-support system in the context of specific health programmes and interventions | **1.1 List of related health interventions** based on WHO’s UHC essential interventions <br/> **1.2 List of related WHO recommendations** based on guidelines and guidance documents
+Overview of the health interventions and WHO recommendations included within this digital adaptation kit (DAK). DAKs are meant to be a repackaging and integration of WHO guidelines and guidance documents in a particular health domain. The list of health interventions is drawn from the universal health coverage ([UHC](https://www.who.int/universal-health-coverage/compendium/interventions-by-programme-area)) menu of interventions compiled by WHO (15). | Setting the stage – To   understand how this DAK would be applied to a digital tracking and   decision-support system in the context of specific health programmes and interventions | **1.1 List of related health interventions** based on WHO’s UHC essential interventions <br/> **1.2 List of related WHO recommendations** based on guidelines and guidance documents
 
 Guidance for 1.1 (List of related health interventions)
 * 	Insert a bulleted list of relevant interventions for the health domain in the DAK based on the UHC compendium of interventions
@@ -215,7 +215,7 @@ Guidance
 
 Description | Purpose | Outputs
 -- | -- | --
-Narratives that describe how the different personas may interact with each other. The user scenarios are only illustrative and are intended to give an idea of a typical workflow.|**Contextualization** – To understand how the system would be used, and how it would fit into existing workflows|**3.n Example narratives** of how the targeted personas may interact with each other during a workflow <br/>**3.n+1 Interpretations** of user scenarios on how they guide the development of data elements, decision support, and functional requirements 
+Narratives that describe how the different personas may interact with each other. The user scenarios are only illustrative and are intended to give an idea of a typical workflow.|**Contextualization** – To understand how the system would be used, and how it would fit into existing workflows|**Example narratives** of how the targeted personas may interact with each other during a workflow <br/>**Interpretations** of user scenarios on how they guide the development of data elements, decision support, and functional requirements 
 
 Guidance
 *	User Scenarios are a narrative description of how the end user would interact with the digital system.
@@ -234,35 +234,34 @@ Guidance
 
 Description | Purpose | Outputs
 -- | -- | --
-A business process is a set of related activities or tasks performed together to achieve the objectives of the health programme area, such as registration, counselling, referrals (1,16). Workflows are a visual representation of the progression of activities (tasks, decision points, interactions) that are performed within the business process (1,16). |**Contextualization and system design** – To understand how the digital system would fit into existing workflows and how best to design the system for that purpose|**4.1 Overview matrix** presenting the key processes in family planning <br/> **4.n Workflows** for identified business processes with annotations 
+A business process is a set of related activities or tasks performed together to achieve the objectives of the health programme area, such as registration, counselling, referrals. Workflows are a visual representation of the progression of activities (tasks, decision points, interactions) that are performed within the business process. |**Contextualization and system design** – To understand how the digital system would fit into existing workflows and how best to design the system for that purpose|**Overview matrix** presenting the key processes in family planning <br/> **Workflows** for identified business processes with annotations 
 
 Guidance
 *	The business process and workflow should follow the BPMN standard
-*	Use [cawemo](https://cawemo.com/) to create the business process diagrams
-	*	Save them in the DAK folder on SharePoint exported as a ‘.bpmn’ file and 
-	*	Include them in the DAK main document as an image
+*	Use your preferred BPMN tool (Microsoft Visio, [Camunda Modeler](https://camunda.com/platform/modeler/), [draw.io](https://app.diagrams.net/) or any other tool) to create the business process diagrams
+	*	Export the ‘.bpmn’ file of each business process and upload the files in the DAK folder on SharePoint
+	*	Export the image file (usually '.png' file) of each business process and include them in the DAK main document as an image
 *	Ideally before getting into specific workflows, you have defined the overview of all business processes in scope and put them in the overview of business processes table in the following format:
 
-No. | Process   name | Process ID | Personas | Objectives | Task set
+Corresponding letter for the process | Process   name | Process ID | Personas | Objectives | Task set
 -- | -- | -- | -- | -- | --
 [Alphabets series from A, B, C   so on and so forth..] | Title | ID used to reference this process throughout the DAK    [This will be important for referencing the other components like data   elements and decision logic. It is simply the “abbreviated health domain.#”   For example, “ANC.B” refers to the “Routine ANC Contact” process.] | Individuals interacting to complete the process    [Which groups of people or key functions and roles are involved in   completing the process?  E.g. Nurse, Head Nurse, Community Health   Worker, District Health Office, Client          Note: These are the groups that should be reflected in each swim lane   of your workflow diagram] | A concrete statement describing what the process seeks to achieve    [What is the purpose of this process? A short description of the   process can be detailed here as well.] | The general set of activities performed within the process    [What are the key tasks, aligned with the health worker cadres’ roles   and responsibilities that are involved in this business process? What   activity triggers the start of this process? When does this process end?]
 
 *	Once all workflows are identified, start going through each workflow one by one to do the following:
 	*	Define the start and end point for each workflow
 	*	Define the workflow
-		*		For each workflow defined then derive the data elements needed, and the decision support needed
+	*	For each workflow defined then derive the data elements needed, and the decision support needed
 *	Getting consensus on workflows can get challenging and some tips here might help:
-	*	The workflow should be high level enough to stay valid at a global context and a one that allows for country contextualization. Do not include low level details where the processes might not necessarily stay true across countries
+	*	The workflow should be high level enough to stay valid at a global context and allow for country contextualization. Do not include low level details where the processes might not necessarily stay true across countries
 	*	If the guidelines are not recently updated and the technical team has ideas that are forward looking for the system, go for future state of the systems along with sign off on the same with technical teams
 
 ## 5. Data Dictionary
 Description | Purpose | Outputs
 -- | -- | --
-Data elements required throughout the different points of the workflow.These data elements are mapped to the International Classification of Diseases version 11 (ICD-11) codes and other established concept mapping standards to ensure the data dictionary is compatible with other digital systems |**System design and interoperability** – To know which data elements need to be logged and how they map to other standard terminologies (e.g. ICD, Systematized Nomenclature of Medicine [SNOMED]) for interoperability with other standards-based systems |*5.1 List of core data elements* <br/>*5.2 List of calculated data elements* <br/> *5.3 Additional considerations* for adapting data dictionary <br/>Link to data dictionary with detailed data specifications in spreadsheet format (Web Annex A) 
+Data elements required throughout the different points of the workflow. These data elements are mapped to the International Classification of Diseases version 11 (ICD-11) codes and other established concept mapping standards to ensure the data dictionary is compatible with other digital systems |**System design and interoperability** – To know which data elements need to be logged and how they map to other standard terminologies (e.g. ICD, Systematized Nomenclature of Medicine [SNOMED]) for interoperability with other standards-based systems |*List of core data elements* <br/>*List of calculated data elements* <br/> *Additional considerations* for adapting data dictionary <br/>Link to data dictionary with detailed data specifications in spreadsheet format (Web Annex A) 
 
 Guidance
-*	Only data that needs to be persisted for reporting, auditing, aggregation and exchange should be captured in the data dictionary. Any data element that is needed for secondary calculation that doesn't have an explicit need to persist, report, audit, aggregate or exchange should not be captured in the data dictionary (e.g. Data elements that are needed for the user interface (UI) of the reference application to be more user friendly should not be captured)
-*	For calculated fields, where data can be updated real time (such as Age) or where data is not dynamic (such as Age as of visit date), please denote that in the data element description (column D) and calculation fields (column I). Please see row 13 and row 14 in Health abbr.A. Registration tab for examples.
+*	Only data that need to be stored for reporting, auditing, decision-support logic, aggregation and exchange should be captured in the data dictionary. Any data element that is needed for secondary calculation that does not have an explicit need to store, report, audit, use in decision-support logic, aggregate or exchange should not be captured in the data dictionary (e.g. data elements that are needed for the user interface [UI] of the reference application to be more user-friendly should not be captured).
 *	The following information is required for each data element: activity ID, data element ID, data element label, description and definition, data type and coding
 *	The following information is optional based on the type of data element: input option, quantity sub-type, calculation, validation condition, required, conditionality, linkages to decision support table, linkages to aggregate indicators, annotations, 
 *	Notations for some of the required information include:
@@ -274,7 +273,7 @@ Guidance
 ## 6. Decision support and logic
 Description | Purpose | Outputs
 -- | -- | --
-Decision-support logic and algorithms to support appropriate service delivery in accordance with WHO clinical, public health and data use guidelines. |**System design and adherence to recommended clinical practice** – To know what underlying logic needs to be coded into the system  |*6.1 List of decisions that need to be made throughout the encounter <br/> Link to decision-support tables in a spreadsheet format with inputs, outputs and triggers for each decision-support logic (Web Annex B) 
+Decision-support logic and algorithms to support appropriate service delivery in accordance with WHO clinical, public health and data use guidelines. |**System design and adherence to recommended clinical practice** – To know what underlying logic needs to be coded into the system  |*List of decisions that need to be made throughout the encounter <br/> Link to decision-support tables in a spreadsheet format with inputs, outputs and triggers for each decision-support logic (Web Annex B) 
 
 Guidance
 *	The decision support and logic table should strictly follow the normative contents of the [DMN standard](https://www.omg.org/spec/DMN/1.4/Beta1/PDF)
@@ -287,16 +286,16 @@ Guidance
 ## 7. Scheduling logic
 Description | Purpose | Outputs
 -- | -- | --
-Scheduling logic and algorithms to support appropriate reminders and alerts in accordance with WHO clinical, public health and data use guidelines.|**System design and adherence to recommended clinical practice** – To know what underlying logic needs to be coded into the system  |*7.1 List of scheduling logic*<br/> Link to Scheduling logic for services in spreadsheet format (Web Annex E) 
+Scheduling logic and algorithms to support appropriate reminders and alerts in accordance with WHO clinical, public health and data use guidelines.|**System design and adherence to recommended clinical practice** – To know what underlying logic needs to be coded into the system  |*List of scheduling logic*<br/> Link to Scheduling logic for services in spreadsheet format (Web Annex E) 
 
 ## 8. Indicators
 Description | Purpose | Outputs
 -- | -- | --
-Core set of indicators that need to be aggregated for decision-making, performance metrics, and subnational and national reporting. These indicators and metrics are based on data that can feasibly be captured from a routine digital system, rather than survey-based tools. |**System design and adherence to recommended health monitoring practices** – To know what calculations and secondary data use are needed for the system, based on the principle of “collect once, use many” (9)  |**8.1 Indicators table** with numerator and denominator of data elements for calculation, along with appropriate disaggregation (Web Annex C) 
+Core set of indicators that need to be aggregated for decision-making, performance metrics, and subnational and national reporting. These indicators and metrics are based on data that can feasibly be captured from a routine digital system, rather than survey-based tools. |**System design and adherence to recommended health monitoring practices** – To know what calculations and secondary data use are needed for the system, based on the principle of “collect once, use many” |**Indicators table** with numerator and denominator of data elements for calculation, along with appropriate disaggregation (Web Annex C) 
 
 Guidance
-*	The following information is required for each indicator: indicator ID, indicator name, definition, numeration definition, numerator computation, denominator definition and denominator computation
-*	The following information is optional for indicator (based on the indicator type): disaggregations and references
+*	The following information is required for each indicator: indicator ID, indicator name, definition, numerator definition, numerator computation, denominator definition and denominator computation, references
+*	The following information is optional for indicator (based on the indicator type): disaggregation
 
 ## 9. Functional and non-functional requirements
 Description | Purpose | Outputs
@@ -340,18 +339,18 @@ Guidance
 # Library of commonly used components
 ## Key Personas
 
-**Occupational   title** | **Description **| **Different names** | **ISCO code (21)**
+**Occupational   title** | **Description** | **Different names** | **[International Standard for Classification of Occupations code](https://www.ilo.org/public/english/bureau/stat/isco/isco08/index.htm)**
 -- | -- | -- | --
-Auxiliary nurse midwife (ANM) | ANMs assist in the provision of maternal and newborn health care, particularly during childbirth but also in the prenatal and postpartum periods. ANMs have   some training in secondary school and a period of on-the-job training may be included, sometimes formalized in apprenticeships. Like an auxiliary nurse,   an auxiliary nurse midwife has basic nursing skills but no training in nursing decision-making. They possess some competencies in midwifery but are not fully qualified as midwives (22). | Auxiliary midwife (e.g. Bidan in Indonesia) | 3221   (Nursing associate professional)<br/>3222   (Midwifery associate professional) Midwife | A   person who has been assessed and registered by a state midwifery regulatory authority or similar regulatory authority. They offer care to childbearing women during pregnancy, labour and birth, and during the postpartum period.   They also care for the newborn and assist the mother with breastfeeding.   Their education lasts three, four or more years in nursing school, and it leads to a university or postgraduate university degree, or the equivalent. A   registered midwife has the full range of midwifery skills (22). | Registered   midwife, midwife, community midwife, nurse-midwife | 2222   (Midwifery professional)
-Nurse | A   graduate who has been legally authorized (registered) to practise after examination by a state board of nurse examiners or similar regulatory authority. Education includes three, four or more years in nursing school,   and it leads to a university or postgraduate university degree, or the equivalent. A registered nurse has the full range of nursing skills (20). | Registered   nurse, nurse practitioner, clinical nurse specialist, advance practice nurse,   practice nurse, licensed nurse, diploma nurse, BS nurse, nurse clinician | 2221   (Nursing professional)
+Auxiliary nurse midwife (ANM) | ANMs assist in the provision of maternal and newborn health care, particularly during childbirth but also in the prenatal and postpartum periods. ANMs have   some training in secondary school and a period of on-the-job training may be included, sometimes formalized in apprenticeships. Like an auxiliary nurse,   an auxiliary nurse midwife has basic nursing skills but no training in nursing decision-making. They possess some competencies in midwifery but are not fully qualified as midwives. | Auxiliary midwife (e.g. Bidan in Indonesia) | 3221   (Nursing associate professional)<br/>3222   (Midwifery associate professional) Midwife | A   person who has been assessed and registered by a state midwifery regulatory authority or similar regulatory authority. They offer care to childbearing women during pregnancy, labour and birth, and during the postpartum period.   They also care for the newborn and assist the mother with breastfeeding.   Their education lasts three, four or more years in nursing school, and it leads to a university or postgraduate university degree, or the equivalent. A   registered midwife has the full range of midwifery skills. | Registered   midwife, midwife, community midwife, nurse-midwife | 2222   (Midwifery professional)
+Nurse | A   graduate who has been legally authorized (registered) to practise after examination by a state board of nurse examiners or similar regulatory authority. Education includes three, four or more years in nursing school,   and it leads to a university or postgraduate university degree, or the equivalent. A registered nurse has the full range of nursing skills. | Registered   nurse, nurse practitioner, clinical nurse specialist, advance practice nurse,   practice nurse, licensed nurse, diploma nurse, BS nurse, nurse clinician | 2221   (Nursing professional)
 
 ## Related Personas
 
-**Name **| **Description **| **Different names   (if relevant)** | **ISCO code     (if relevant) (21)**
+**Name** | **Description** | **Different names   (if relevant)** | **[International Standard for Classification of Occupations code (if relevant)](https://www.ilo.org/public/english/bureau/stat/isco/isco08/index.htm)**
 -- | -- | -- | --
 Client | A   man or woman who intends to receive family planning services from the targeted health worker personas. A client who is under 19 years of age is considered to be an adolescent. | Family   planning client | N/A
-Lay health worker | Any health worker who performs functions related to health-care delivery, was trained in some way in the context of the intervention but has received no   formal professional or paraprofessional certificate or tertiary education degree (22). | Community   health volunteer, village health worker, treatment supporter, promotors, etc. | 3259   (Health associate professionals not elsewhere classified)
-Community   health worker | Community health workers provide health education, referral and follow-up; case management and basic preventive health care; and home visiting services to specific communities. They provide support and assistance to clients seeking family planning and their families in navigating the health and social services system (20). | Health   extension worker | 3253   (Community health workers)
+Lay health worker | Any health worker who performs functions related to health-care delivery, was trained in some way in the context of the intervention but has received no   formal professional or paraprofessional certificate or tertiary education degree. | Community   health volunteer, village health worker, treatment supporter, promotors, etc. | 3259   (Health associate professionals not elsewhere classified)
+Community   health worker | Community health workers provide health education, referral and follow-up; case management and basic preventive health care; and home visiting services to specific communities. They provide support and assistance to clients seeking family planning and their families in navigating the health and social services system. | Health   extension worker | 3253   (Community health workers)
 Pharmacist | Often encountered at a retail outlet (e.g. a pharmacy, “chemist” or drug store), a   pharmacist stores, preserves, compounds and dispenses medicinal products,   including contraception. They counsel on the proper use and adverse effects of contraception following prescriptions issued by medical doctors and other healthcare professionals. Depending on the country policy, prescriptions for contraceptives might not be required and pharmacists are able to dispense contraceptives directly to the client. | Chemist,   clinical pharmacist, community pharmacist, hospital pharmacist, retail pharmacist,   dispensing chemist | 2262   (Pharmacists) Physician | A   legally qualified and licensed practitioner of medicine, concerned with maintaining or restoring human health through the study, diagnosis and treatment of disease and injury, through the science of medicine and the applied practice of that science. A medical doctor requires training in medical school. Depending on the jurisdiction and on the university providing the training, these may be either undergraduate-entry or graduate-entry courses. Gaining a basic medical degree may take from five to nine years,   depending on the jurisdiction and the university providing the training. | Family   doctor, general practitioner, medical doctor, specialist doctor (e.g.   gynaecologist, obstetrician), non-specialist doctor | 2211   (Generalist medical practitioners)<br/>2212   (Specialist medical practitioner)
 Laboratory   technician | A   person who performs clinical tests on specimens of bodily fluids and tissues in order to get information about the health of a patient or cause of death.   They use approved assays (phenotypic culture based, line-probe assays, etc.)    and operate equipment such as microscopes, PCR machines and flame photometers for analysis of biological material including sputum, stool,   blood, urine, pleural fluid, cerebrospinal fluid and respiratory samples.   This category includes occupations for which competent performance usually requires formal training in biomedical science, medical technology or a   related field. | Medical   laboratory technician, pathology laboratory technician, medical laboratory   assistant, pathology technician, laboratory personnel,   laboratory worker | 3212   (Medical and Pathology Laboratory Technicians)
 
@@ -366,5 +365,3 @@ SME subject matter expert<br/>
 DAK digital adaptation kit<br/>
 
 # References
-15. UHC compendium: repository of interventions for universal health coverage. Geneva: World Health Organization; 2020 (https://www.who.int/universal-health-coverage/compendium/interventions-by-programme-area, accessed 17 December 2020).
-
