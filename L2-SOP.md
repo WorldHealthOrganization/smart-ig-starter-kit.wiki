@@ -159,83 +159,6 @@ Figure X depicts the step-by-step process to obtain clearance for the publicatio
 
 ![image](https://user-images.githubusercontent.com/38657562/230876254-12e7018d-26d1-4098-9420-1202ca6d07c7.png)
 
-
-## 4. Business processes and workflows
-
-Description | Purpose | Outputs
--- | -- | --
-A business process is a set of related activities or tasks performed together to achieve the objectives of the health programme area, such as registration, counselling, referrals. Workflows are a visual representation of the progression of activities (tasks, decision points, interactions) that are performed within the business process. |**Contextualization and system design** – To understand how the digital system would fit into existing workflows and how best to design the system for that purpose|**Overview matrix** presenting the key processes in family planning <br/> **Workflows** for identified business processes with annotations 
-
-Guidance
-*	The business process and workflow should follow the BPMN standard
-*	Use your preferred BPMN tool (Microsoft Visio, [Camunda Modeler](https://camunda.com/platform/modeler/), [draw.io](https://app.diagrams.net/) or any other tool) to create the business process diagrams
-	*	Export the ‘.bpmn’ file of each business process and upload the files in the DAK folder on SharePoint
-	*	Export the image file (usually '.png' file) of each business process and include them in the DAK main document as an image
-*	Ideally before getting into specific workflows, you have defined the overview of all business processes in scope and put them in the overview of business processes table in the following format:
-
-Corresponding letter for the process | Process   name | Process ID | Personas | Objectives | Task set
--- | -- | -- | -- | -- | --
-[Alphabets series from A, B, C   so on and so forth..] | Title | ID used to reference this process throughout the DAK    [This will be important for referencing the other components like data   elements and decision logic. It is simply the “abbreviated health domain.#”   For example, “ANC.B” refers to the “Routine ANC Contact” process.] | Individuals interacting to complete the process    [Which groups of people or key functions and roles are involved in   completing the process?  E.g. Nurse, Head Nurse, Community Health   Worker, District Health Office, Client          Note: These are the groups that should be reflected in each swim lane   of your workflow diagram] | A concrete statement describing what the process seeks to achieve    [What is the purpose of this process? A short description of the   process can be detailed here as well.] | The general set of activities performed within the process    [What are the key tasks, aligned with the health worker cadres’ roles   and responsibilities that are involved in this business process? What   activity triggers the start of this process? When does this process end?]
-
-*	Once all workflows are identified, start going through each workflow one by one to do the following:
-	*	Define the start and end point for each workflow
-	*	Define the workflow
-	*	For each workflow defined then derive the data elements needed, and the decision support needed
-*	Getting consensus on workflows can get challenging and some tips here might help:
-	*	The workflow should be high level enough to stay valid at a global context and allow for country contextualization. Do not include low level details where the processes might not necessarily stay true across countries
-	*	If the guidelines are not recently updated and the technical team has ideas that are forward looking for the system, go for future state of the systems along with sign off on the same with technical teams
-
-## 5. Data Dictionary
-Description | Purpose | Outputs
--- | -- | --
-Data elements required throughout the different points of the workflow. These data elements are mapped to the International Classification of Diseases version 11 (ICD-11) codes and other established concept mapping standards to ensure the data dictionary is compatible with other digital systems |**System design and interoperability** – To know which data elements need to be logged and how they map to other standard terminologies (e.g. ICD, Systematized Nomenclature of Medicine [SNOMED]) for interoperability with other standards-based systems |*List of core data elements* <br/>*List of calculated data elements* <br/> *Additional considerations* for adapting data dictionary <br/>Link to data dictionary with detailed data specifications in spreadsheet format (Web Annex A) 
-
-Guidance
-*	Only data that need to be stored for reporting, auditing, decision-support logic, aggregation and exchange should be captured in the data dictionary. Any data element that is needed for secondary calculation that does not have an explicit need to store, report, audit, use in decision-support logic, aggregate or exchange should not be captured in the data dictionary (e.g. data elements that are needed for the user interface [UI] of the reference application to be more user-friendly should not be captured).
-*	The following information is required for each data element: activity ID, data element ID, data element label, description and definition, data type and coding
-*	The following information is optional based on the type of data element: input option, quantity sub-type, calculation, validation condition, required, conditionality, linkages to decision support table, linkages to aggregate indicators, annotations, 
-*	Notations for some of the required information include:
-	*	**Activity ID:** "Process ID""activity number"."activity name"
-	*	**Data Element ID:** "Process ID""activity number".“DE”“Running number”
-	*	**Explain Conditionality:** "Required if input in" "Data Element ID" "Data element label" "is true"
-
-
-## 6. Decision support and logic
-Description | Purpose | Outputs
--- | -- | --
-Decision-support logic and algorithms to support appropriate service delivery in accordance with WHO clinical, public health and data use guidelines. |**System design and adherence to recommended clinical practice** – To know what underlying logic needs to be coded into the system  |*List of decisions that need to be made throughout the encounter <br/> Link to decision-support tables in a spreadsheet format with inputs, outputs and triggers for each decision-support logic (Web Annex B) 
-
-Guidance
-*	The decision support and logic table should strictly follow the normative contents of the [DMN standard](https://www.omg.org/spec/DMN/1.4/Beta1/PDF)
-*	While starting the decision table, please make sure to choose a hit policy indicator. The hit policy specifies what the result of the decision is in cases of overlapping rules.
-*	Notations for some of the required information include:
-	*	**Decision ID:** “Process ID” “activity number”.”DT”
-	*	**Trigger:** “Process ID” “activity number” “activity name”
-	*	**Rule ID:** “Process ID” “activity number”.”DT”.”Rule number”
-
-## 7. Scheduling logic
-Description | Purpose | Outputs
--- | -- | --
-Scheduling logic and algorithms to support appropriate reminders and alerts in accordance with WHO clinical, public health and data use guidelines.|**System design and adherence to recommended clinical practice** – To know what underlying logic needs to be coded into the system  |*List of scheduling logic*<br/> Link to Scheduling logic for services in spreadsheet format (Web Annex E) 
-
-## 8. Indicators
-Description | Purpose | Outputs
--- | -- | --
-Core set of indicators that need to be aggregated for decision-making, performance metrics, and subnational and national reporting. These indicators and metrics are based on data that can feasibly be captured from a routine digital system, rather than survey-based tools. |**System design and adherence to recommended health monitoring practices** – To know what calculations and secondary data use are needed for the system, based on the principle of “collect once, use many” |**Indicators table** with numerator and denominator of data elements for calculation, along with appropriate disaggregation (Web Annex C) 
-
-Guidance
-*	The following information is required for each indicator: indicator ID, indicator name, definition, numerator definition, numerator computation, denominator definition and denominator computation, references
-*	The following information is optional for indicator (based on the indicator type): disaggregation
-
-## 9. Functional and non-functional requirements
-Description | Purpose | Outputs
--- | -- | --
-List of core functions and capabilities the system must have to meet the end-users’ needs and achieve tasks within the business process.|**System design** – To know what the system should be able to do |**9.1 Table of functional requirements** <br/> **9.2 Table of and non-functional requirements** with the intended end-user of each requirement, as well as why that user needs that functionality in the system (Web Annex D) 
-
-Guidance
-*	Functional and non-functional requirements should be restricted to what the requirements are coming from the L1 recommendations in terms of the health and data content and decision support logic
-*	Any other best practice requirements that are nice to have in terms of user-friendliness or cybersecurity can be shared as examples of requirements in a separate table which is not to be included in the compliance checks in the digital clearinghouse
-
 # FAQs
 ## General
 ## Health interventions and recommendations
@@ -256,12 +179,19 @@ Personas maybe identified/detailed in the following ways:
 	*	The business process workflow should capture 80% of the scenario leaving out 20% for country adaptations
 	*	The level of detail should be tied to the necessity of detail in WHO recommendations
 	*	If the level of detail included in the workflow becomes applicable in one country context but not relevant in another – then probably simplification of the workflow and generalizing the workflow is needed
-
+Guidance
+*	Should I follow a standard when developing the business processes and workflows?
+	*	The business processes should follow the [BPMN standard](https://www.bpmn.org/)
+*	Getting consensus on workflows can get challenging and some tips here might help:
+	*	The workflow should be high level enough to stay valid at a global context and allow for country contextualization. Do not include low level details where the processes might not necessarily stay true across countries
+	*	If the guidelines are not recently updated and the technical team has ideas that are forward looking for the system, go for future state of the systems along with sign off on the same with technical teams
 
 ## Data dictionary
 *	Which data elements are grayed out in the data dictionary?
 *	Is there any naming convention for data element labels?
-## Decision support and logic
+## Decision-support and logic
+*	Should I follow a standard when developing the decision-support tables?
+	*	The decision support and logic table should strictly follow the normative contents of the [DMN standard](https://www.omg.org/spec/DMN/1.4/Beta1/PDF)
 *	Can rows with the same input entry be merged?
 	*	Yes, rows with same input entry can be merged as per below criteria
  
@@ -272,8 +202,11 @@ Personas maybe identified/detailed in the following ways:
 *	How to introduce decisions like “compelling reason” in the decision support table?
 	
 ## Indicators
-## Functional and non-functional requirements
-*	Are interoperability requirements functional requirements or nonfunctional requirements?
+## Functional and non-functional requirements 
+*	Some tips on defining requirements:
+	*	Functional and non-functional requirements should be restricted to what the requirements are coming from the L1 recommendations in terms of the health and data content and decision support logic
+	*	Any other best practice requirements that are nice to have in terms of user-friendliness or cybersecurity can be shared as examples of requirements in a separate table which is not to be included in the compliance checks in the digital clearinghouse
+*	Are interoperability requirements functional requirements or non-functional requirements?
 	
 
 # Library of commonly used components
